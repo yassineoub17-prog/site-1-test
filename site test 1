@@ -1,0 +1,2743 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- ═══════════════════════════════════════ -->
+  <!-- SEO META TAGS -->
+  <!-- ═══════════════════════════════════════ -->
+  <title>Pr Ali Ouboukhlik — Neurochirurgien à Casablanca | Chirurgie cerveau & rachis</title>
+  <meta name="description" content="Professeur Ali Ouboukhlik, neurochirurgien et neurologue à Casablanca. Chirurgie des tumeurs cérébrales, hernies discales, hydrocéphalie. Cabinet Quartier des Hôpitaux. Tél : 05 22 86 21 30." />
+  <meta name="keywords" content="neurochirurgien Casablanca, neurochirurgie Maroc, hernie discale Casablanca, tumeur cérébrale Casablanca, Pr Ouboukhlik, chirurgie rachis Casablanca, hydrocéphalie" />
+  <meta name="author" content="Professeur Ali Ouboukhlik" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://www.pr-ouboukhlik.ma/" />
+
+  <!-- Open Graph / WhatsApp / Facebook -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.pr-ouboukhlik.ma/" />
+  <meta property="og:title" content="Pr Ali Ouboukhlik — Neurochirurgien à Casablanca" />
+  <meta property="og:description" content="Professeur titulaire en neurochirurgie adulte et pédiatrique à Casablanca. Plus de 30 ans d'expertise. Diplômé de Marseille, ancien praticien CHU La Timone." />
+  <meta property="og:image" content="https://www.pr-ouboukhlik.ma/og-image.jpg" />
+  <meta property="og:locale" content="fr_MA" />
+  <meta property="og:site_name" content="Pr Ali Ouboukhlik — Neurochirurgien Casablanca" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Pr Ali Ouboukhlik — Neurochirurgien à Casablanca" />
+  <meta name="twitter:description" content="Professeur titulaire en neurochirurgie adulte et pédiatrique. Expert en chirurgie cérébrale et rachidienne à Casablanca." />
+
+  <!-- ═══════════════════════════════════════ -->
+  <!-- SCHEMA.ORG JSON-LD -->
+  <!-- ═══════════════════════════════════════ -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Physician",
+    "name": "Professeur Ali Ouboukhlik",
+    "description": "Professeur titulaire en neurochirurgie adulte et pédiatrique à Casablanca. Diplômé de la Faculté de Médecine de Marseille. Expert en chirurgie des tumeurs cérébrales, hernies discales, hydrocéphalie et neurochirurgie pédiatrique.",
+    "url": "https://www.pr-ouboukhlik.ma",
+    "telephone": "+212522862130",
+    "image": "https://www.pr-ouboukhlik.ma/photo-pr-ouboukhlik.jpg",
+    "priceRange": "$$",
+    "medicalSpecialty": ["Neurosurgery", "Neurology"],
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "15 Rue de la Lande, Angle Rue Amyot, Appartement 15, 2ème étage",
+      "addressLocality": "Casablanca",
+      "addressRegion": "Casablanca-Settat",
+      "postalCode": "20360",
+      "addressCountry": "MA"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": "33.5832",
+      "longitude": "-7.6114"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+        "opens": "09:00",
+        "closes": "18:00"
+      }
+    ],
+    "hasMap": "https://maps.google.com/?q=15+Rue+de+la+Lande+Casablanca",
+    "sameAs": [],
+    "alumniOf": {
+      "@type": "EducationalOrganization",
+      "name": "Faculté de Médecine de Marseille"
+    },
+    "affiliation": [
+      {
+        "@type": "Hospital",
+        "name": "Clinique Al Farabi",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "7 Rue Jean Jaurès",
+          "addressLocality": "Casablanca",
+          "addressCountry": "MA"
+        }
+      }
+    ]
+  }
+  </script>
+
+  <!-- ═══════════════════════════════════════ -->
+  <!-- GOOGLE FONTS -->
+  <!-- ═══════════════════════════════════════ -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400;1,600&family=Inter:wght@300;400;500;600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <style>
+    /* ═══════════════════════════════════════
+       CSS VARIABLES & RESET
+    ══════════════════════════════════════════ */
+    :root {
+      --navy:       #1B3A5C;
+      --navy-dark:  #122840;
+      --blue:       #4A90D9;
+      --blue-light: #6aaee8;
+      --gold:       #C9A84C;
+      --gold-light: #dfc06a;
+      --white:      #FFFFFF;
+      --off-white:  #F8F9FB;
+      --grey-light: #EEF1F5;
+      --grey:       #8899AA;
+      --text:       #1A1A2E;
+      --text-light: #4A5568;
+      --whatsapp:   #25D366;
+      --whatsapp-dark: #1aad4e;
+      --danger:     #E53E3E;
+      --shadow-sm:  0 2px 8px rgba(27,58,92,0.08);
+      --shadow-md:  0 4px 24px rgba(27,58,92,0.12);
+      --shadow-lg:  0 8px 48px rgba(27,58,92,0.18);
+      --radius-sm:  8px;
+      --radius-md:  12px;
+      --radius-lg:  20px;
+      --transition: all 0.3s cubic-bezier(0.4,0,0.2,1);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; font-size: 16px; }
+
+    body {
+      font-family: 'Inter', 'DM Sans', sans-serif;
+      color: var(--text);
+      background: var(--white);
+      overflow-x: hidden;
+      line-height: 1.6;
+    }
+
+    img { max-width: 100%; height: auto; display: block; }
+    a { text-decoration: none; color: inherit; }
+    ul, ol { list-style: none; }
+
+    /* ═══════════════════════════════════════
+       TYPOGRAPHY
+    ══════════════════════════════════════════ */
+    h1, h2, h3, h4 {
+      font-family: 'Playfair Display', Georgia, serif;
+      line-height: 1.2;
+      color: var(--navy);
+    }
+    h1 { font-size: clamp(2rem, 5vw, 3.2rem); font-weight: 700; }
+    h2 { font-size: clamp(1.6rem, 3.5vw, 2.4rem); font-weight: 600; }
+    h3 { font-size: clamp(1.2rem, 2.5vw, 1.6rem); font-weight: 600; }
+    h4 { font-size: 1.1rem; font-weight: 600; }
+    p { color: var(--text-light); line-height: 1.8; }
+
+    .text-gold { color: var(--gold); }
+    .text-navy { color: var(--navy); }
+    .text-blue { color: var(--blue); }
+
+    /* ═══════════════════════════════════════
+       LAYOUT UTILITIES
+    ══════════════════════════════════════════ */
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+    .section { padding: 80px 0; }
+    .section-sm { padding: 56px 0; }
+    .section-header { text-align: center; margin-bottom: 56px; }
+    .section-header p { max-width: 600px; margin: 16px auto 0; font-size: 1.05rem; }
+    .section-badge {
+      display: inline-block;
+      background: rgba(201,168,76,0.12);
+      color: var(--gold);
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      padding: 6px 16px;
+      border-radius: 20px;
+      margin-bottom: 12px;
+    }
+    .divider-gold {
+      width: 64px;
+      height: 3px;
+      background: linear-gradient(90deg, var(--gold), var(--gold-light));
+      margin: 20px auto 0;
+      border-radius: 2px;
+    }
+
+    /* ═══════════════════════════════════════
+       BUTTONS
+    ══════════════════════════════════════════ */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 14px 28px;
+      border-radius: var(--radius-sm);
+      font-family: 'Inter', sans-serif;
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: var(--transition);
+      border: none;
+      min-height: 52px;
+      white-space: nowrap;
+      text-align: center;
+    }
+    .btn-primary {
+      background: linear-gradient(135deg, var(--whatsapp), #1aad4e);
+      color: var(--white);
+      box-shadow: 0 4px 16px rgba(37,211,102,0.35);
+    }
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 28px rgba(37,211,102,0.45);
+      background: linear-gradient(135deg, #1aad4e, var(--whatsapp));
+    }
+    .btn-secondary {
+      background: transparent;
+      color: var(--white);
+      border: 2px solid rgba(255,255,255,0.6);
+    }
+    .btn-secondary:hover {
+      background: rgba(255,255,255,0.15);
+      border-color: var(--white);
+    }
+    .btn-navy {
+      background: var(--navy);
+      color: var(--white);
+      box-shadow: var(--shadow-md);
+    }
+    .btn-navy:hover {
+      background: var(--navy-dark);
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-lg);
+    }
+    .btn-outline {
+      background: transparent;
+      color: var(--navy);
+      border: 2px solid var(--navy);
+    }
+    .btn-outline:hover {
+      background: var(--navy);
+      color: var(--white);
+    }
+    .btn-gold {
+      background: linear-gradient(135deg, var(--gold), var(--gold-light));
+      color: var(--white);
+      box-shadow: 0 4px 16px rgba(201,168,76,0.35);
+    }
+    .btn-gold:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 28px rgba(201,168,76,0.45);
+    }
+
+    /* ═══════════════════════════════════════
+       NAVIGATION
+    ══════════════════════════════════════════ */
+    .nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 1000;
+      background: rgba(255,255,255,0.97);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(27,58,92,0.08);
+      transition: var(--transition);
+    }
+    .nav.scrolled {
+      box-shadow: 0 2px 20px rgba(27,58,92,0.12);
+    }
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 72px;
+      gap: 24px;
+    }
+    .nav-logo {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.2;
+    }
+    .nav-logo-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--navy);
+      white-space: nowrap;
+    }
+    .nav-logo-sub {
+      font-size: 0.72rem;
+      color: var(--gold);
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+    .nav-links a {
+      font-size: 0.88rem;
+      font-weight: 500;
+      color: var(--text-light);
+      padding: 8px 14px;
+      border-radius: 6px;
+      transition: var(--transition);
+    }
+    .nav-links a:hover, .nav-links a.active {
+      color: var(--navy);
+      background: var(--off-white);
+    }
+    .nav-cta {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .nav-whatsapp {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--whatsapp);
+      color: white;
+      padding: 10px 18px;
+      border-radius: var(--radius-sm);
+      font-size: 0.85rem;
+      font-weight: 600;
+      transition: var(--transition);
+    }
+    .nav-whatsapp:hover {
+      background: var(--whatsapp-dark);
+      transform: translateY(-1px);
+    }
+    .nav-tel {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      color: var(--navy);
+      font-weight: 600;
+      font-size: 0.85rem;
+      padding: 10px 14px;
+      border: 1.5px solid var(--grey-light);
+      border-radius: var(--radius-sm);
+      transition: var(--transition);
+    }
+    .nav-tel:hover {
+      border-color: var(--navy);
+      background: var(--off-white);
+    }
+    /* Mobile nav */
+    .nav-toggle {
+      display: none;
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 8px;
+      color: var(--navy);
+      font-size: 1.4rem;
+    }
+    .mobile-menu {
+      display: none;
+      position: fixed;
+      inset: 72px 0 0;
+      background: var(--white);
+      padding: 24px;
+      z-index: 999;
+      flex-direction: column;
+      gap: 8px;
+      border-top: 1px solid var(--grey-light);
+      overflow-y: auto;
+    }
+    .mobile-menu.open { display: flex; }
+    .mobile-menu a {
+      font-size: 1rem;
+      font-weight: 500;
+      color: var(--text);
+      padding: 14px 16px;
+      border-radius: var(--radius-sm);
+      border-bottom: 1px solid var(--grey-light);
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .mobile-menu a:hover { background: var(--off-white); }
+    .mobile-menu-cta {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-top: 16px;
+    }
+
+    /* ═══════════════════════════════════════
+       HERO SECTION
+    ══════════════════════════════════════════ */
+    .hero {
+      min-height: 100vh;
+      background: linear-gradient(135deg, var(--navy-dark) 0%, var(--navy) 55%, #1e4d7b 100%);
+      position: relative;
+      display: flex;
+      align-items: center;
+      padding-top: 72px;
+      overflow: hidden;
+    }
+    /* Decorative background pattern */
+    .hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background-image:
+        radial-gradient(ellipse at 70% 50%, rgba(74,144,217,0.18) 0%, transparent 60%),
+        radial-gradient(ellipse at 20% 80%, rgba(201,168,76,0.08) 0%, transparent 50%);
+      pointer-events: none;
+    }
+    .hero-grid-bg {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(255,255,255,0.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.04) 1px, transparent 1px);
+      background-size: 60px 60px;
+      pointer-events: none;
+    }
+    .hero-inner {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 64px;
+      align-items: center;
+      padding: 80px 0;
+    }
+    .hero-content { max-width: 580px; }
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(201,168,76,0.15);
+      border: 1px solid rgba(201,168,76,0.3);
+      color: var(--gold-light);
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 8px 16px;
+      border-radius: 30px;
+      margin-bottom: 24px;
+    }
+    .hero h1 {
+      color: var(--white);
+      margin-bottom: 8px;
+      font-size: clamp(2rem, 4.5vw, 3rem);
+    }
+    .hero h1 span { color: var(--gold); }
+    .hero-subtitle {
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      font-size: clamp(1rem, 2vw, 1.25rem);
+      color: rgba(255,255,255,0.75);
+      margin-bottom: 24px;
+    }
+    .hero-desc {
+      color: rgba(255,255,255,0.7);
+      font-size: 1rem;
+      line-height: 1.8;
+      margin-bottom: 36px;
+    }
+    .hero-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 40px;
+    }
+    .trust-badge {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.15);
+      color: rgba(255,255,255,0.9);
+      padding: 8px 16px;
+      border-radius: 30px;
+      font-size: 0.82rem;
+      font-weight: 500;
+    }
+    .trust-badge i { color: var(--gold); font-size: 0.9rem; }
+    .hero-cta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    /* Hero Visual / Photo placeholder */
+    .hero-visual {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .hero-photo-wrap {
+      position: relative;
+      width: 380px;
+      max-width: 100%;
+    }
+    .hero-photo-bg {
+      position: absolute;
+      inset: -20px;
+      background: linear-gradient(135deg, rgba(74,144,217,0.2), rgba(201,168,76,0.15));
+      border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%;
+      animation: morphBlob 8s ease-in-out infinite alternate;
+    }
+    @keyframes morphBlob {
+      0% { border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%; }
+      100% { border-radius: 70% 30% 30% 70% / 70% 70% 30% 30%; }
+    }
+    .hero-photo {
+      position: relative;
+      width: 340px;
+      height: 420px;
+      background: linear-gradient(160deg, rgba(74,144,217,0.25) 0%, rgba(27,58,92,0.4) 100%);
+      border-radius: 24px;
+      border: 2px solid rgba(255,255,255,0.12);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      overflow: hidden;
+      box-shadow: var(--shadow-lg);
+      margin: 0 auto;
+    }
+    .hero-photo::before {
+      content: '';
+      position: absolute;
+      bottom: 0; left: 0; right: 0;
+      height: 50%;
+      background: linear-gradient(0deg, rgba(27,58,92,0.7) 0%, transparent 100%);
+    }
+    .hero-photo-icon {
+      font-size: 5rem;
+      color: rgba(255,255,255,0.25);
+      position: relative;
+    }
+    .hero-photo-label {
+      position: absolute;
+      bottom: 0;
+      left: 0; right: 0;
+      padding: 20px;
+      text-align: center;
+    }
+    .hero-photo-label h3 {
+      color: var(--white);
+      font-size: 1.1rem;
+      margin-bottom: 4px;
+    }
+    .hero-photo-label span {
+      color: var(--gold-light);
+      font-size: 0.8rem;
+      font-weight: 500;
+    }
+    /* Floating stats */
+    .hero-stat-card {
+      position: absolute;
+      background: rgba(255,255,255,0.96);
+      border-radius: var(--radius-md);
+      padding: 14px 18px;
+      box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .hero-stat-card.card-1 { top: 30px; left: -40px; }
+    .hero-stat-card.card-2 { bottom: 60px; right: -40px; }
+    .hero-stat-icon {
+      width: 40px; height: 40px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.1rem;
+    }
+    .hero-stat-icon.blue { background: rgba(74,144,217,0.12); color: var(--blue); }
+    .hero-stat-icon.gold { background: rgba(201,168,76,0.12); color: var(--gold); }
+    .hero-stat-num {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.4rem;
+      font-weight: 700;
+      color: var(--navy);
+      line-height: 1;
+    }
+    .hero-stat-label { font-size: 0.72rem; color: var(--text-light); font-weight: 500; }
+    /* Urgence bar */
+    .urgence-bar {
+      position: relative;
+      z-index: 1;
+      background: rgba(229,62,62,0.1);
+      border-top: 1px solid rgba(229,62,62,0.2);
+      padding: 10px 0;
+    }
+    .urgence-inner {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      font-size: 0.85rem;
+    }
+    .urgence-inner a {
+      font-weight: 700;
+      color: #E53E3E;
+      border-bottom: 1px solid currentColor;
+    }
+    .urgence-inner span { color: rgba(255,255,255,0.7); }
+
+    /* ═══════════════════════════════════════
+       WHY SECTION
+    ══════════════════════════════════════════ */
+    .why-section { background: var(--off-white); }
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+    }
+    .why-card {
+      background: var(--white);
+      border-radius: var(--radius-md);
+      padding: 32px 24px;
+      text-align: center;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid rgba(27,58,92,0.06);
+      transition: var(--transition);
+    }
+    .why-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+    }
+    .why-icon {
+      width: 60px; height: 60px;
+      border-radius: 16px;
+      background: linear-gradient(135deg, var(--navy), var(--blue));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 20px;
+      font-size: 1.5rem;
+      color: white;
+    }
+    .why-card h4 { margin-bottom: 10px; color: var(--navy); }
+    .why-card p { font-size: 0.9rem; }
+
+    /* ═══════════════════════════════════════
+       SPECIALITES SECTION
+    ══════════════════════════════════════════ */
+    .spec-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      justify-content: center;
+      margin-bottom: 40px;
+    }
+    .spec-tab {
+      background: var(--off-white);
+      border: 1.5px solid var(--grey-light);
+      color: var(--text-light);
+      padding: 10px 20px;
+      border-radius: 30px;
+      font-size: 0.88rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+    .spec-tab.active, .spec-tab:hover {
+      background: var(--navy);
+      border-color: var(--navy);
+      color: var(--white);
+    }
+    .spec-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+    .spec-card {
+      background: var(--white);
+      border: 1px solid var(--grey-light);
+      border-radius: var(--radius-md);
+      padding: 28px 24px;
+      transition: var(--transition);
+      cursor: pointer;
+      position: relative;
+      overflow: hidden;
+    }
+    .spec-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0;
+      width: 4px;
+      height: 100%;
+      background: linear-gradient(180deg, var(--navy), var(--blue));
+      opacity: 0;
+      transition: var(--transition);
+    }
+    .spec-card:hover {
+      border-color: var(--blue);
+      box-shadow: var(--shadow-md);
+      transform: translateY(-2px);
+    }
+    .spec-card:hover::before { opacity: 1; }
+    .spec-icon {
+      width: 48px; height: 48px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, rgba(27,58,92,0.08), rgba(74,144,217,0.12));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 16px;
+      font-size: 1.3rem;
+      color: var(--navy);
+      transition: var(--transition);
+    }
+    .spec-card:hover .spec-icon {
+      background: linear-gradient(135deg, var(--navy), var(--blue));
+      color: white;
+    }
+    .spec-card h4 { margin-bottom: 8px; font-size: 1rem; }
+    .spec-card p { font-size: 0.85rem; margin-bottom: 16px; }
+    .spec-card-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: var(--whatsapp);
+      font-size: 0.82rem;
+      font-weight: 600;
+      transition: var(--transition);
+    }
+    .spec-card-link:hover { gap: 10px; }
+    .spec-category { display: none; }
+    .spec-category.active { display: contents; }
+
+    /* ═══════════════════════════════════════
+       PATHOLOGIES DÉTAILLÉES
+    ══════════════════════════════════════════ */
+    .patho-section { background: var(--navy); }
+    .patho-section .section-badge { background: rgba(201,168,76,0.15); }
+    .patho-section h2 { color: var(--white); }
+    .patho-section .section-header p { color: rgba(255,255,255,0.65); }
+    .patho-accordions { max-width: 900px; margin: 0 auto; }
+    .patho-item {
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: var(--radius-md);
+      margin-bottom: 12px;
+      overflow: hidden;
+      transition: var(--transition);
+    }
+    .patho-item.open {
+      background: rgba(255,255,255,0.1);
+      border-color: rgba(201,168,76,0.3);
+    }
+    .patho-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 20px 24px;
+      cursor: pointer;
+      gap: 16px;
+    }
+    .patho-header-left {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+    .patho-ico {
+      width: 44px; height: 44px;
+      border-radius: 12px;
+      background: rgba(201,168,76,0.15);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.2rem;
+      color: var(--gold);
+      flex-shrink: 0;
+    }
+    .patho-header h4 { color: var(--white); font-size: 1rem; }
+    .patho-header small { color: rgba(255,255,255,0.5); font-size: 0.8rem; }
+    .patho-toggle {
+      width: 36px; height: 36px;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.08);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: rgba(255,255,255,0.6);
+      flex-shrink: 0;
+      transition: var(--transition);
+    }
+    .patho-item.open .patho-toggle {
+      background: var(--gold);
+      color: white;
+      transform: rotate(45deg);
+    }
+    .patho-body {
+      display: none;
+      padding: 0 24px 24px;
+    }
+    .patho-item.open .patho-body { display: block; }
+    .patho-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16px; margin-bottom: 20px; }
+    .patho-col h5 {
+      color: var(--gold);
+      font-size: 0.78rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 10px;
+      font-family: 'Inter', sans-serif;
+    }
+    .patho-col ul li {
+      color: rgba(255,255,255,0.7);
+      font-size: 0.88rem;
+      padding: 3px 0 3px 14px;
+      position: relative;
+    }
+    .patho-col ul li::before {
+      content: '›';
+      position: absolute;
+      left: 0;
+      color: var(--gold);
+    }
+    .patho-urgence {
+      background: rgba(229,62,62,0.1);
+      border: 1px solid rgba(229,62,62,0.25);
+      border-radius: var(--radius-sm);
+      padding: 12px 16px;
+      color: #fc8181;
+      font-size: 0.85rem;
+      margin-bottom: 16px;
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+    }
+
+    /* ═══════════════════════════════════════
+       PROCESSUS RDV
+    ══════════════════════════════════════════ */
+    .process-section { background: var(--off-white); }
+    .process-steps {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+      position: relative;
+    }
+    .process-steps::before {
+      content: '';
+      position: absolute;
+      top: 36px;
+      left: calc(12.5% + 36px);
+      right: calc(12.5% + 36px);
+      height: 2px;
+      background: linear-gradient(90deg, var(--navy), var(--blue));
+      z-index: 0;
+    }
+    .process-step {
+      text-align: center;
+      position: relative;
+      z-index: 1;
+    }
+    .process-num {
+      width: 72px; height: 72px;
+      border-radius: 50%;
+      background: white;
+      border: 3px solid var(--navy);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 20px;
+      font-family: 'Playfair Display', serif;
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--navy);
+      box-shadow: var(--shadow-md);
+    }
+    .process-step:nth-child(2) .process-num { border-color: var(--blue); color: var(--blue); }
+    .process-step:nth-child(3) .process-num { border-color: var(--gold); color: var(--gold); }
+    .process-step:nth-child(4) .process-num { border-color: var(--whatsapp); color: var(--whatsapp); }
+    .process-step h4 { margin-bottom: 8px; }
+    .process-step p { font-size: 0.88rem; }
+
+    /* ═══════════════════════════════════════
+       PARCOURS / TIMELINE
+    ══════════════════════════════════════════ */
+    .parcours-section { background: var(--white); }
+    .parcours-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; }
+    .parcours-photo {
+      background: linear-gradient(135deg, var(--off-white), var(--grey-light));
+      border-radius: var(--radius-lg);
+      padding: 40px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .parcours-photo::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: linear-gradient(135deg, rgba(27,58,92,0.04), rgba(74,144,217,0.06));
+    }
+    .parcours-photo-placeholder {
+      width: 160px; height: 160px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--navy), var(--blue));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 24px;
+      font-size: 4rem;
+      color: rgba(255,255,255,0.4);
+      border: 4px solid var(--gold);
+    }
+    .parcours-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-top: 24px;
+    }
+    .parcours-stat {
+      background: white;
+      border-radius: var(--radius-sm);
+      padding: 16px 12px;
+      text-align: center;
+      box-shadow: var(--shadow-sm);
+    }
+    .parcours-stat-num {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: var(--navy);
+      line-height: 1;
+    }
+    .parcours-stat-num span { color: var(--gold); }
+    .parcours-stat-label { font-size: 0.72rem; color: var(--text-light); font-weight: 500; margin-top: 4px; }
+    .timeline { position: relative; padding-left: 32px; }
+    .timeline::before {
+      content: '';
+      position: absolute;
+      left: 0; top: 8px; bottom: 8px;
+      width: 2px;
+      background: linear-gradient(180deg, var(--navy), var(--blue), var(--gold));
+    }
+    .timeline-item { position: relative; margin-bottom: 32px; }
+    .timeline-dot {
+      position: absolute;
+      left: -40px; top: 4px;
+      width: 16px; height: 16px;
+      border-radius: 50%;
+      background: var(--white);
+      border: 3px solid var(--navy);
+      transition: var(--transition);
+    }
+    .timeline-item:nth-child(2) .timeline-dot { border-color: var(--blue); }
+    .timeline-item:nth-child(3) .timeline-dot { border-color: var(--gold); }
+    .timeline-item:nth-child(4) .timeline-dot { border-color: var(--whatsapp); }
+    .timeline-year {
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--gold);
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      margin-bottom: 4px;
+    }
+    .timeline-item h4 { margin-bottom: 4px; }
+    .timeline-item p { font-size: 0.88rem; }
+
+    /* ═══════════════════════════════════════
+       AVIS PATIENTS
+    ══════════════════════════════════════════ */
+    .avis-section { background: var(--off-white); }
+    .avis-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+    .avis-card {
+      background: var(--white);
+      border-radius: var(--radius-md);
+      padding: 32px 28px;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid var(--grey-light);
+      transition: var(--transition);
+    }
+    .avis-card:hover { box-shadow: var(--shadow-md); transform: translateY(-2px); }
+    .avis-stars { color: #F6C90E; font-size: 1rem; margin-bottom: 16px; letter-spacing: 2px; }
+    .avis-text {
+      font-style: italic;
+      color: var(--text-light);
+      line-height: 1.8;
+      margin-bottom: 20px;
+      font-size: 0.95rem;
+    }
+    .avis-author {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .avis-avatar {
+      width: 44px; height: 44px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 1rem;
+      color: white;
+      flex-shrink: 0;
+    }
+    .avis-avatar.a1 { background: linear-gradient(135deg, var(--navy), var(--blue)); }
+    .avis-avatar.a2 { background: linear-gradient(135deg, var(--blue), #5ba3e8); }
+    .avis-avatar.a3 { background: linear-gradient(135deg, var(--gold), var(--gold-light)); }
+    .avis-name { font-weight: 600; color: var(--navy); font-size: 0.9rem; }
+    .avis-patho { font-size: 0.78rem; color: var(--text-light); }
+    .avis-disclaimer {
+      text-align: center;
+      margin-top: 20px;
+      font-size: 0.75rem;
+      color: var(--grey);
+      font-style: italic;
+    }
+
+    /* ═══════════════════════════════════════
+       FORMULAIRE RDV
+    ══════════════════════════════════════════ */
+    .rdv-section { background: var(--white); }
+    .rdv-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: start; }
+    .rdv-form-wrap {
+      background: var(--off-white);
+      border-radius: var(--radius-lg);
+      padding: 40px;
+      box-shadow: var(--shadow-md);
+    }
+    .rdv-form-wrap h3 { margin-bottom: 8px; }
+    .rdv-form-wrap > p { margin-bottom: 28px; font-size: 0.9rem; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .form-group { margin-bottom: 16px; }
+    .form-group label {
+      display: block;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--navy);
+      margin-bottom: 6px;
+    }
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 12px 16px;
+      border: 1.5px solid var(--grey-light);
+      border-radius: var(--radius-sm);
+      font-family: 'Inter', sans-serif;
+      font-size: 0.92rem;
+      color: var(--text);
+      background: white;
+      transition: var(--transition);
+      outline: none;
+      min-height: 48px;
+    }
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      border-color: var(--blue);
+      box-shadow: 0 0 0 3px rgba(74,144,217,0.12);
+    }
+    .form-group textarea { min-height: 100px; resize: vertical; }
+    .rdv-form-btns { display: flex; flex-direction: column; gap: 12px; margin-top: 8px; }
+    .rdv-info { }
+    .rdv-info-title { margin-bottom: 28px; }
+    .rdv-info-card {
+      background: var(--off-white);
+      border-radius: var(--radius-md);
+      padding: 24px;
+      margin-bottom: 16px;
+      border: 1px solid var(--grey-light);
+    }
+    .rdv-info-card h5 {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--gold);
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+    .rdv-info-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+    .rdv-info-item i { color: var(--blue); font-size: 1rem; margin-top: 2px; flex-shrink: 0; }
+    .rdv-info-item span { font-size: 0.88rem; color: var(--text-light); line-height: 1.5; }
+    .rdv-info-item a { color: var(--navy); font-weight: 600; }
+    .assurance-pills { display: flex; flex-wrap: wrap; gap: 8px; }
+    .assurance-pill {
+      background: rgba(74,144,217,0.1);
+      color: var(--blue);
+      padding: 4px 12px;
+      border-radius: 20px;
+      font-size: 0.78rem;
+      font-weight: 600;
+    }
+    .urgence-card {
+      background: rgba(229,62,62,0.06);
+      border: 1.5px solid rgba(229,62,62,0.2);
+      border-radius: var(--radius-md);
+      padding: 20px 24px;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+    .urgence-icon {
+      width: 48px; height: 48px;
+      border-radius: 12px;
+      background: rgba(229,62,62,0.1);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.3rem;
+      color: #E53E3E;
+      flex-shrink: 0;
+    }
+    .urgence-card h5 { color: #E53E3E; font-size: 0.9rem; margin-bottom: 2px; font-family: 'Inter', sans-serif; }
+    .urgence-card p { font-size: 0.82rem; }
+
+    /* ═══════════════════════════════════════
+       CONTACT & MAP
+    ══════════════════════════════════════════ */
+    .contact-section { background: var(--off-white); }
+    .contact-inner { display: grid; grid-template-columns: 1fr 1.4fr; gap: 48px; align-items: start; }
+    .contact-info-block { }
+    .contact-badge-list { margin: 28px 0; }
+    .contact-info-item {
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+      margin-bottom: 24px;
+    }
+    .contact-info-icon {
+      width: 44px; height: 44px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, var(--navy), var(--blue));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.1rem;
+      color: white;
+      flex-shrink: 0;
+    }
+    .contact-info-text h5 { font-family: 'Inter', sans-serif; font-size: 0.78rem; font-weight: 700; color: var(--gold); text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 4px; }
+    .contact-info-text p, .contact-info-text a { font-size: 0.92rem; color: var(--text-light); font-weight: 400; }
+    .contact-info-text a { color: var(--navy); font-weight: 600; }
+    .map-wrap {
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-md);
+    }
+    .map-wrap iframe {
+      width: 100%;
+      height: 420px;
+      border: none;
+      display: block;
+    }
+    .clinique-card {
+      background: white;
+      border-radius: var(--radius-md);
+      padding: 20px;
+      margin-top: 16px;
+      border: 1px solid var(--grey-light);
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+    }
+    .clinique-card i { color: var(--gold); font-size: 1.2rem; margin-top: 2px; }
+
+    /* ═══════════════════════════════════════
+       FOOTER
+    ══════════════════════════════════════════ */
+    footer {
+      background: var(--navy-dark);
+      color: rgba(255,255,255,0.75);
+    }
+    .footer-main {
+      padding: 64px 0 40px;
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1.5fr;
+      gap: 48px;
+    }
+    .footer-brand-name {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.1rem;
+      color: white;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+    .footer-brand-sub { color: var(--gold); font-size: 0.78rem; font-weight: 600; letter-spacing: 0.08em; margin-bottom: 16px; text-transform: uppercase; }
+    .footer-desc { font-size: 0.88rem; line-height: 1.8; margin-bottom: 20px; }
+    .footer-social { display: flex; gap: 10px; }
+    .footer-social-link {
+      width: 36px; height: 36px;
+      border-radius: 8px;
+      background: rgba(255,255,255,0.08);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: rgba(255,255,255,0.7);
+      transition: var(--transition);
+    }
+    .footer-social-link:hover { background: var(--blue); color: white; }
+    .footer-col-title {
+      color: white;
+      font-size: 0.85rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      margin-bottom: 16px;
+      font-family: 'Inter', sans-serif;
+    }
+    .footer-col-title::after {
+      content: '';
+      display: block;
+      width: 24px;
+      height: 2px;
+      background: var(--gold);
+      margin-top: 6px;
+    }
+    .footer-links { display: flex; flex-direction: column; gap: 8px; }
+    .footer-links a { font-size: 0.88rem; color: rgba(255,255,255,0.65); transition: var(--transition); }
+    .footer-links a:hover { color: white; padding-left: 4px; }
+    .footer-contact-item {
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+      margin-bottom: 12px;
+      font-size: 0.85rem;
+    }
+    .footer-contact-item i { color: var(--gold); margin-top: 2px; flex-shrink: 0; }
+    .footer-contact-item a { color: rgba(255,255,255,0.85); font-weight: 500; }
+    .footer-divider { border: none; border-top: 1px solid rgba(255,255,255,0.08); }
+    .footer-bottom {
+      padding: 20px 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 0.8rem;
+    }
+    .footer-bottom p { font-size: 0.8rem; }
+    .footer-disclaimer {
+      background: rgba(229,62,62,0.08);
+      border-top: 1px solid rgba(229,62,62,0.15);
+      padding: 14px 0;
+      text-align: center;
+    }
+    .footer-disclaimer p {
+      font-size: 0.8rem;
+      color: rgba(255,255,255,0.5);
+    }
+    .footer-disclaimer strong { color: #fc8181; }
+
+    /* ═══════════════════════════════════════
+       FLOATING WHATSAPP BUTTON
+    ══════════════════════════════════════════ */
+    .wa-float {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      z-index: 9999;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 10px;
+    }
+    .wa-tooltip {
+      background: var(--navy);
+      color: white;
+      padding: 8px 14px;
+      border-radius: 20px;
+      font-size: 0.82rem;
+      font-weight: 500;
+      white-space: nowrap;
+      box-shadow: var(--shadow-md);
+      animation: fadeInRight 0.4s ease;
+      display: none;
+    }
+    .wa-float:hover .wa-tooltip { display: block; }
+    .wa-btn {
+      width: 60px; height: 60px;
+      border-radius: 50%;
+      background: var(--whatsapp);
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.6rem;
+      box-shadow: 0 4px 20px rgba(37,211,102,0.45);
+      transition: var(--transition);
+      position: relative;
+    }
+    .wa-btn::before {
+      content: '';
+      position: absolute;
+      inset: -4px;
+      border-radius: 50%;
+      border: 2px solid rgba(37,211,102,0.3);
+      animation: waPulse 2s ease-in-out infinite;
+    }
+    .wa-btn:hover {
+      background: var(--whatsapp-dark);
+      transform: scale(1.1);
+    }
+    @keyframes waPulse {
+      0%, 100% { transform: scale(1); opacity: 0.6; }
+      50% { transform: scale(1.2); opacity: 0; }
+    }
+    @keyframes fadeInRight {
+      from { opacity: 0; transform: translateX(10px); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+
+    /* ═══════════════════════════════════════
+       SECTION CTA BANNER
+    ══════════════════════════════════════════ */
+    .cta-banner {
+      background: linear-gradient(135deg, var(--navy), var(--navy-dark));
+      padding: 64px 0;
+      position: relative;
+      overflow: hidden;
+    }
+    .cta-banner::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse at 60% 50%, rgba(74,144,217,0.15), transparent 60%);
+    }
+    .cta-banner-inner {
+      position: relative;
+      z-index: 1;
+      text-align: center;
+    }
+    .cta-banner h2 { color: white; margin-bottom: 12px; }
+    .cta-banner p { color: rgba(255,255,255,0.7); margin-bottom: 32px; max-width: 500px; margin-left: auto; margin-right: auto; }
+    .cta-banner-btns { display: flex; justify-content: center; flex-wrap: wrap; gap: 14px; }
+
+    /* ═══════════════════════════════════════
+       SCROLL-TO-TOP
+    ══════════════════════════════════════════ */
+    #scrollTop {
+      position: fixed;
+      bottom: 96px;
+      right: 24px;
+      z-index: 9998;
+      width: 44px; height: 44px;
+      border-radius: 50%;
+      background: var(--navy);
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1rem;
+      box-shadow: var(--shadow-md);
+      cursor: pointer;
+      opacity: 0;
+      transition: var(--transition);
+      pointer-events: none;
+    }
+    #scrollTop.visible { opacity: 1; pointer-events: all; }
+
+    /* ═══════════════════════════════════════
+       RESPONSIVE — TABLET (768px)
+    ══════════════════════════════════════════ */
+    @media (max-width: 1024px) {
+      .hero-inner { grid-template-columns: 1fr; gap: 40px; padding: 60px 0 40px; }
+      .hero-visual { order: -1; }
+      .hero-photo-wrap { max-width: 300px; }
+      .hero-photo { width: 280px; height: 340px; }
+      .hero-stat-card.card-1 { left: 0; }
+      .hero-stat-card.card-2 { right: 0; }
+      .why-grid { grid-template-columns: repeat(2, 1fr); }
+      .spec-grid { grid-template-columns: repeat(2, 1fr); }
+      .avis-grid { grid-template-columns: 1fr 1fr; }
+      .avis-grid .avis-card:nth-child(3) { display: none; }
+      .patho-grid { grid-template-columns: 1fr 1fr; }
+      .process-steps { grid-template-columns: repeat(2, 1fr); }
+      .process-steps::before { display: none; }
+      .parcours-inner { grid-template-columns: 1fr; }
+      .rdv-inner { grid-template-columns: 1fr; }
+      .contact-inner { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr 1fr; gap: 32px; }
+      .nav-links, .nav-tel { display: none; }
+      .nav-toggle { display: flex; }
+      .nav-whatsapp span { display: none; }
+      .nav-whatsapp { padding: 10px 14px; }
+    }
+
+    @media (max-width: 640px) {
+      .section { padding: 56px 0; }
+      .container { padding: 0 16px; }
+      .why-grid { grid-template-columns: 1fr; gap: 16px; }
+      .spec-grid { grid-template-columns: 1fr; }
+      .avis-grid { grid-template-columns: 1fr; }
+      .avis-grid .avis-card:nth-child(3) { display: block; }
+      .process-steps { grid-template-columns: 1fr; }
+      .form-row { grid-template-columns: 1fr; }
+      .patho-grid { grid-template-columns: 1fr; }
+      .hero-cta { flex-direction: column; }
+      .hero-cta .btn { width: 100%; justify-content: center; }
+      .cta-banner-btns { flex-direction: column; align-items: center; }
+      .cta-banner-btns .btn { width: 100%; max-width: 320px; justify-content: center; }
+      .footer-grid { grid-template-columns: 1fr; gap: 28px; }
+      .footer-bottom { flex-direction: column; text-align: center; }
+      .hero-photo { width: 260px; height: 300px; }
+      .parcours-stats { grid-template-columns: repeat(3, 1fr); }
+    }
+
+    @media (max-width: 380px) {
+      h1 { font-size: 1.75rem; }
+      .hero-badges { gap: 8px; }
+      .trust-badge { font-size: 0.75rem; padding: 6px 12px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════ -->
+  <!-- NAVIGATION -->
+  <!-- ═══════════════════════════════════════ -->
+  <nav class="nav" id="mainNav" role="navigation" aria-label="Navigation principale">
+    <div class="container">
+      <div class="nav-inner">
+        <a href="#accueil" class="nav-logo">
+          <span class="nav-logo-title">Pr Ali Ouboukhlik</span>
+          <span class="nav-logo-sub">Neurochirurgien · Casablanca</span>
+        </a>
+        <div class="nav-links">
+          <a href="#accueil" class="active">Accueil</a>
+          <a href="#specialites">Spécialités</a>
+          <a href="#pathologies">Pathologies</a>
+          <a href="#parcours">Parcours</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="nav-cta">
+          <a href="tel:+212522862130" class="nav-tel" aria-label="Appeler le cabinet">
+            <i class="fa fa-phone"></i>
+            <span>05 22 86 21 30</span>
+          </a>
+          <a href="https://wa.me/212522862130?text=Bonjour%20Professeur%20Ouboukhlik%2C%20je%20souhaite%20prendre%20rendez-vous." target="_blank" rel="noopener" class="nav-whatsapp" aria-label="Prendre rendez-vous sur WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+            <span>RDV WhatsApp</span>
+          </a>
+          <button class="nav-toggle" id="navToggle" aria-label="Ouvrir le menu" aria-expanded="false">
+            <i class="fa fa-bars"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu" role="dialog" aria-modal="true" aria-label="Menu mobile">
+    <a href="#accueil" onclick="closeMobileMenu()"><i class="fa fa-home"></i> Accueil</a>
+    <a href="#specialites" onclick="closeMobileMenu()"><i class="fa fa-stethoscope"></i> Spécialités</a>
+    <a href="#pathologies" onclick="closeMobileMenu()"><i class="fa fa-notes-medical"></i> Pathologies</a>
+    <a href="#parcours" onclick="closeMobileMenu()"><i class="fa fa-user-md"></i> Parcours & Expertise</a>
+    <a href="#rdv" onclick="closeMobileMenu()"><i class="fa fa-calendar-check"></i> Prendre RDV</a>
+    <a href="#contact" onclick="closeMobileMenu()"><i class="fa fa-map-marker-alt"></i> Contact & Accès</a>
+    <div class="mobile-menu-cta">
+      <a href="https://wa.me/212522862130?text=Bonjour%20Professeur%20Ouboukhlik%2C%20je%20souhaite%20prendre%20rendez-vous." target="_blank" class="btn btn-primary" aria-label="Prendre rendez-vous sur WhatsApp">
+        <i class="fab fa-whatsapp"></i> Prendre RDV sur WhatsApp
+      </a>
+      <a href="tel:+212522862130" class="btn btn-navy" aria-label="Appeler le cabinet">
+        <i class="fa fa-phone"></i> Appeler le cabinet
+      </a>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════ -->
+  <!-- HERO SECTION -->
+  <!-- ═══════════════════════════════════════ -->
+  <section class="hero" id="accueil" aria-labelledby="hero-heading">
+    <div class="hero-grid-bg"></div>
+    <div class="container">
+      <div class="hero-inner">
+        <!-- Content -->
+        <div class="hero-content">
+          <div class="hero-badge" aria-label="Qualification">
+            <i class="fa fa-award"></i>
+            Professeur Titulaire en Neurochirurgie
+          </div>
+          <h1 id="hero-heading">
+            Professeur Ali<br><span>Ouboukhlik</span>
+          </h1>
+          <p class="hero-subtitle">Neurochirurgien & Neurologue à Casablanca</p>
+          <p class="hero-desc">
+            Diplômé de la Faculté de Médecine de Marseille, ancien praticien au CHU La Timone et au CHU Ibn Rochd de Casablanca, le Pr Ouboukhlik met plus de 30 ans d'expertise au service de votre santé neurologique. Une prise en charge humaine, précise, et au niveau des meilleurs standards internationaux.
+          </p>
+          <!-- Trust badges -->
+          <div class="hero-badges">
+            <span class="trust-badge"><i class="fa fa-graduation-cap"></i> Professeur universitaire</span>
+            <span class="trust-badge"><i class="fa fa-clock"></i> +30 ans d'expérience</span>
+            <span class="trust-badge"><i class="fa fa-child"></i> Adulte & pédiatrique</span>
+          </div>
+          <!-- CTA -->
+          <div class="hero-cta">
+            <a
+              href="https://wa.me/212522862130?text=Bonjour%20Professeur%20Ouboukhlik%2C%20je%20souhaite%20prendre%20rendez-vous."
+              target="_blank" rel="noopener"
+              class="btn btn-primary"
+              aria-label="Prendre rendez-vous sur WhatsApp avec le Pr Ouboukhlik"
+            >
+              <i class="fab fa-whatsapp" style="font-size:1.2rem"></i>
+              Prendre Rendez-vous sur WhatsApp
+            </a>
+            <a href="tel:+212522862130" class="btn btn-secondary" aria-label="Appeler le cabinet du Pr Ouboukhlik">
+              <i class="fa fa-phone"></i>
+              Appeler le cabinet
+            </a>
+          </div>
+        </div>
+        <!-- Visual -->
+        <div class="hero-visual">
+          <div class="hero-photo-wrap">
+            <div class="hero-photo-bg"></div>
+            <div class="hero-photo">
+              <i class="fa fa-user-md hero-photo-icon" aria-hidden="true"></i>
+              <div class="hero-photo-label">
+                <h3>Pr Ali Ouboukhlik</h3>
+                <span>Neurochirurgien — Casablanca</span>
+              </div>
+            </div>
+            <!-- Floating stat card 1 -->
+            <div class="hero-stat-card card-1" aria-hidden="true">
+              <div class="hero-stat-icon blue"><i class="fa fa-brain"></i></div>
+              <div>
+                <div class="hero-stat-num">+30</div>
+                <div class="hero-stat-label">Ans d'expérience</div>
+              </div>
+            </div>
+            <!-- Floating stat card 2 -->
+            <div class="hero-stat-card card-2" aria-hidden="true">
+              <div class="hero-stat-icon gold"><i class="fa fa-hospital"></i></div>
+              <div>
+                <div class="hero-stat-num">CHU</div>
+                <div class="hero-stat-label">La Timone · Ibn Rochd</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Urgence bar -->
+    <div class="urgence-bar" role="alert" aria-live="polite">
+      <div class="container">
+        <div class="urgence-inner">
+          <i class="fa fa-exclamation-triangle" style="color:#fc8181"></i>
+          <span style="color:rgba(255,255,255,0.7)">En cas d'urgence neurologique :</span>
+          <a href="tel:15" aria-label="Appeler le SAMU au 15">Appelez le 15 (SAMU)</a>
+          <span style="color:rgba(255,255,255,0.4)">•</span>
+          <a href="tel:+212522862130" style="color:#fc8181;font-weight:700" aria-label="Urgence cabinet">ou le cabinet : 05 22 86 21 30</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════ -->
+  <!-- POURQUOI CONSULTER -->
+  <!-- ═══════════════════════════════════════ -->
+  <section class="section why-section" id="pourquoi">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">Pourquoi nous choisir</span>
+        <h2>Votre santé neurologique entre des mains expertes</h2>
+        <p>Le Pr Ouboukhlik conjugue formation d'excellence, expérience internationale et engagement humain pour offrir une prise en charge globale et personnalisée.</p>
+        <div class="divider-gold"></div>
+      </div>
+      <div class="why-grid">
+        <div class="why-card">
+          <div class="why-icon"><i class="fa fa-graduation-cap" aria-hidden="true"></i></div>
+          <h4>Expertise Reconnue</h4>
+          <p>Professeur titulaire diplômé de Marseille, ex-praticien au CHU La Timone et Ibn Rochd, et ancien Secrétaire Général de la Société Marocaine de Neurochirurgie.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon"><i class="fa fa-clock" aria-hidden="true"></i></div>
+          <h4>30 Ans d'Expérience</h4>
+          <p>Une expérience clinique et chirurgicale étendue sur plus de trois décennies, dans la neurochirurgie adulte, pédiatrique et la neurologie.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon"><i class="fa fa-microscope" aria-hidden="true"></i></div>
+          <h4>Techniques Avancées</h4>
+          <p>Chirurgie mini-invasive, endoscopique cérébrale, stéréotaxique et percutanée — les techniques les plus modernes au service de votre rétablissement.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon"><i class="fa fa-heart" aria-hidden="true"></i></div>
+          <h4>Prise en Charge Globale</h4>
+          <p>Du diagnostic à la rééducation post-opératoire, le Professeur accompagne chaque patient avec écoute, pédagogie et continuité de soins.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════ -->
+  <!-- SPÉCIALITÉS -->
+  <!-- ═══════════════════════════════════════ -->
+  <section class="section" id="specialites" style="background:var(--white)">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">Domaines d'intervention</span>
+        <h2>Nos Spécialités & Actes Chirurgicaux</h2>
+        <p>Une gamme complète d'interventions neurochirurgicales et neurologiques, pour adultes et enfants.</p>
+        <div class="divider-gold"></div>
+      </div>
+      <!-- Tabs -->
+      <div class="spec-tabs" role="tablist" aria-label="Catégories de spécialités">
+        <button class="spec-tab active" onclick="switchTab(this,'cranienne')" role="tab" aria-selected="true">🧠 Neurochirurgie crânienne</button>
+        <button class="spec-tab" onclick="switchTab(this,'rachidienne')" role="tab" aria-selected="false">🦴 Neurochirurgie rachidienne</button>
+        <button class="spec-tab" onclick="switchTab(this,'pediatrique')" role="tab" aria-selected="false">👶 Neurochirurgie pédiatrique</button>
+        <button class="spec-tab" onclick="switchTab(this,'neurologie')" role="tab" aria-selected="false">⚡ Neurologie & Consultations</button>
+      </div>
+      <!-- Grid -->
+      <div class="spec-grid" id="specGrid">
+        <!-- CRÂNIENNE -->
+        <div class="spec-category active" id="cat-cranienne">
+          <div class="spec-card">
+            <div class="spec-icon"><i class="fa fa-brain" aria-hidden="true"></i></div>
+            <h4>Tumeurs cérébrales</h4>
+            <p>Chirurgie des gliomes, méningiomes et métastases. Ablation précise avec préservation maximale des fonctions neurologiques.</p>
+            <a href="https://wa.me/212522862130?text=Bonjour%20Professeur%20Ouboukhlik%2C%20je%20souhaite%20consulter%20pour%20une%20tumeur%20c%C3%A9r%C3%A9brale." target="_blank" rel="noopener" class="spec-card-link" aria-label="Prendre RDV pour une tumeur cérébrale">
+              <i class="fab fa-whatsapp"></i> Prendre RDV pour ce motif <i class="fa fa-arrow-right"></i>
+            </a>
+          </div>
+          <div class="spec-card">
+            <div class="spec-icon"><i class="fa fa-heartbeat" aria-hidden="true"></i></div>
+            <h4>Anévrismes cérébraux</h4>
+            <p>Traitement chirurgical des anévrismes intracrâniens pour prévenir la rupture et l'hémorragie sous-arachnoïdienne.</p>
+            <a href="https://wa.me/212522862130?text=Bonjour%20Professeur%20Ouboukhlik%2C%20je%20souhaite%20consulter%20pour%20un%20an%C3%A9vrisme%20c%C3%A9r%C3%A9bral." target="_blank" rel="noopener" class="spec-card-link" aria-label="Prendre RDV pour un anévrisme cérébral">
+              <i class="fab fa-whatsapp"></i> Prendre RDV pour ce motif <i class="fa fa-arrow-right"></i>
+            </a>
+          </div>
+          <div class="spec-card">
+            <div class="spec-icon"><i class="fa fa-network-wired" aria-hidden="true"></i></div>
+            <h4>Malformations vasculaires (MAV)</h4>
+            <p>Prise en charge chirurgicale des malformations artério-veineuses cérébrales pour éliminer le risque hémorragique.</p>
+            <a href="https://wa.me/212522862130?text=Bonjour%20Professeur%20Ouboukhlik%2C%20je%20souhaite%20consulter%20pour%20une%20malformation%20vasculaire." target="_blank" rel="noopener" class="spec-card-link">
+              <i class="fab fa-whatsapp"></i> Prendre RDV pour ce motif <i class="fa fa-arrow-right"></i>
+            </a>
+          </div>
+          <div class="spec-card">
+            <div class="spec-icon"><i class="fa fa-tint" aria-hidden="true"></i></div>
+            <h4>Hydrocéphalie</h4>
+            <p>Pose de dérivations ventriculaires pour traiter l'accumulation excessive de liquide céphalo-rachidien dans le cerveau.</p>
+            <a href="https://wa.me/212522862130?text=Bonjour%20Professeur%20Ouboukhlik%2C%20je%20souhaite%20consulter%20pour%20hydrocéphalie." target="_blank" rel="noopener" class="spec-card-link">
+              <i class="fab fa-whatsapp"></i> Prendre RDV pour ce motif <i class="fa fa-arrow-right"></i>
+            </a>
+          </div>
+          <div class="spec-card">
+            <div class="spec-icon"><i class="fa fa-crosshairs" aria-hidden="true"></i></div>
+            <h4>Chirurgie stéréotaxique</h4>
+            <p>Intervention de haute précision guidée par imagerie 3D pour atteindre des cibles cérébrales profondes sans ouverture large du crâne.</p>
+            <a href="https://wa.me/212522862130?text=Bonjour%20Professeur%20Ouboukhlik%2C%20je%20souhaite%20consulter%20pour%20chirurgie%20stéréotaxique." target="_blank" rel="noopener" class="spec-card-link">
+              <i class="fab fa-whatsapp"></i> Prendre RDV pour ce motif <i class="fa fa-arrow-right"></i>
+            </a>
+          </div>
+          <div class="spec-card">
+            <div class="spec-icon"><i class="fa fa-head-side-mask" aria-hidden="true"></i></div>
+            <h4>Traumatismes crâniens</h4>
+            <p>Chirurgie urgente des hématomes intracrâniens et traitement des fractures du crâne suite à un traumatisme.</p>
+            <a href="https://wa.me/212522862130?text=Bonjour%20Professeur%20Ouboukhlik%2C%20je%20souhaite%20consulter%20pour%20un%20traumatisme%20cr%C3%A2nien." target="_blank" rel="noopener" class="spec-card-link">
+              <i class="fab fa-whatsapp"></i> Prendre RDV pour ce motif <i class="fa fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- RACHIDIENNE -->
+        <div class="spec-category" id="cat-rachidienne">
+          <div class="spec-card">
+            <div class="spec-icon"><i class="fa fa-bone" aria-hidden="true"></i></div>
+            <h4>Hernie discale (cervicale, dorsale, lombaire)</h4>
+            <p>Décompression chirurgicale du nerf ou de la moelle épinière comprimé par un disque hernié, avec résolution rapide de la douleur.</p>
+            <a href="https://wa.me/212522862130?text=Bonjour%20Professeur%20Ouboukhlik%2C%20je%20souhaite%20consulter%20pour%20une%20hernie%20discale." target="_blank" rel="noopener" class="spec-card-link">
+              <i class="fab fa-whatsapp"></i> Prendre RDV pour ce motif <i class="fa fa-arrow-right"></i>
+            </a>
+          </div>
+          <div class="spec-card">
+            <div class="spec-icon"><i class="fa fa-compress-alt" aria-hidden="true"></i></div>
+            <h4>Canal lombaire étroit</h4>
+            <p>Élargissement du canal vertébral pour soulager la compression nerveuse responsable de douleurs aux jambes et de difficultés à marcher.</p>
+            <a href="https://wa.me/212522862130?text=Bonjour%20Professeur%20Ouboukhlik%2C%20je%20souhaite%20consulter%20pour%20un%20canal%20lombaire%20étroit." target="_blank" rel="noopener" class="spec-card-link">
+              <i class="fab fa-whatsapp"></i> Prendre RDV pour ce motif <i class="fa fa-arrow-right"></i>
+            </a>
+          </div>
+          <div class="spec-card">
+            <div class="spec-icon"><i class="fa fa-sliders-h" aria-hidden="true"></i></div>
+            <h4>Chirurgie mini-invasive du rachis</h4>
+            <p>Techniques percutanées et endoscopiques permettant une récupération accélérée avec des incisions minimes.</p>
+            <a href="https://wa.me/212522862130?text=Bonjour%20Professeur%20Ouboukhlik%2C%20je%20souhaite%20consulter%20pour%20chirurgie%20mini-invasive%20du%20rachis." target="_blank" rel="noopener" class="spec-card-link">
+              <i class="fab fa-whatsapp"></i> Prendre RDV pour ce motif <i class="fa fa-arrow-right"></i>
+            </a>
+          </div>
+          <div class="spec-card">
+            <div class="spec-icon"><i class="fa fa-link" aria-hidden="true"></i></div>
+            <h4>Spondylodèse & stabilisation vertébrale</h4>
+            <p>Fusion et fixation des vertèbres instables par matériel chirurgical pour restaurer la stabilité de la colonne vertébrale.</p>
+            <a href="https://wa.me/212522862130?text=Bonjour%20Professeur%20Ouboukhlik%2C%20je%20souhaite%20consulter%20pour%20spondylodèse." target="_blank" rel="noopener" class="spec-card-link">
+              <i class="fab fa-whatsapp"></i> Prendre RDV pour ce motif <i class="fa fa-arrow-right"></i>
+            </a>
+          </div>
+          <div class="spec-card">
+            <div class="spec-icon"><i class="fa fa-bolt" aria-hidden="true"></i></div>
+            <h4>Fractures vertébrales</h4>
+            <p>Traitement chirurgical ou percutané des fractures vertébrales traumatiques ou ostéoporotiques pour restaurer la hauteur et la stabilité.</p>
+            <a href="https://wa.me/212522862130?text=Bonjour%20Professeur%20Ouboukhlik%2C%20je%20souhaite%20consulter%20pour%20fracture%20vertébrale." target="_blank" rel="noopener" class="spec-card-link">
+              <i class="fab fa-whatsapp"></i> Prendre RDV pour ce motif <i class="fa fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- PÉDIATRIQUE -->
+        <div class="spec-category" id="cat-pediatrique">
+          <div class="spec-card">
+            <div class="spec-icon"><i class="fa fa-baby" aria-hidden="true"></i></div>
+            <h4>Hydrocéphalie de l'enfant</h4>
+            <p>Traitement spécialisé de l'accumulation de liquide dans le cerveau de l'enfant, par dérivation ou ventriculocisternostomie endoscopique.</p>
+            <a href="https://wa.me/212522862130?text=Bonjour%20Professeur%20Ouboukhlik%2C%20je%20souhaite%20consulter%20pour%20hydrocéphalie%20de%20l%27enfant." target="_blank" rel="noopener" class="spec-card-link">
+              <i class="fab fa-whatsapp"></i> Prendre RDV pour ce motif <i class="fa fa-arrow-right"></i>
+            </a>
+          </div>
+          <div class="spec-card">
+            <div class="spec-icon"><i class="fa fa-brain" aria-hidden="true"></i></div>
+            <h4>Tumeurs cérébrales pédiatriques</h4>
+            <p>Chirurgie adaptée aux spécificités anatomiques et physiologiques de l'enfant, pour une exérèse tumorale sûre et efficace.</p>
+            <a href="https://wa.me/212522862130?text=Bonjour%20Professeur%20Ouboukhlik%2C%20je%20souhaite%20consulter%20pour%20une%20tumeur%20c%C3%A9r%C3%A9brale%20p%C3%A9diatrique." target="_blank" rel="noopener" class="spec-card-link">
+              <i class="fab fa-whatsapp"></i> Prendre RDV pour ce motif <i class="fa fa-arrow-right"></i>
+            </a>
+          </div>
+          <div class="spec-card">
+            <div class="spec-icon"><i class="fa fa-dna" aria-hidden="true"></i></div>
+            <h4>Malformations congénitales</h4>
+            <p>Correction chirurgicale des malformations congénitales du système nerveux (spina bifida, Chiari, etc.) dès le plus jeune âge.</p>
+            <a href="https://wa.me/212522862130?text=Bonjour%20Professeur%20Ouboukhlik%2C%20je%20souhaite%20consulter%20pour%20malformation%20cong%C3%A9nitale." target="_blank" rel="noopener" class="spec-card-link">
+              <i class="fab fa-whatsapp"></i> Prendre RDV pour ce motif <i class="fa fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- NEUROLOGIE -->
+        <div class="spec-category" id="cat-neurologie">
+          <div class="spec-card">
+            <div class="spec-icon"><i class="fa fa-hand-sparkles" aria-hidden="true"></i></div>
+            <h4>Névralgie cervico-brachiale</h4>
+            <p>Douleur irradiant dans le bras due à la compression d'un nerf cervical. Diagnostic clinique et traitement adapté, chirurgical si nécessaire.</p>
+            <a href="https://wa.me/212522862130?text=Bonjour%20Professeur%20Ouboukhlik%2C%20je%20souhaite%20consulter%20pour%20névralgie%20cervico-brachiale." target="_blank" rel="noopener" class="spec-card-link">
+              <i class="fab fa-whatsapp"></i> Prendre RDV pour ce motif <i class="fa fa-arrow-right"></i>
+            </a>
+          </div>
+          <div class="spec-card">
+            <div class="spec-icon"><i class="fa fa-running" aria-hidden="true"></i></div>
+            <h4>Sciatique & cruralgie</h4>
+            <p>Douleurs irradiant dans la jambe par compression du nerf sciatique ou crural. Traitement médical ou chirurgical selon la sévérité.</p>
+            <a href="https://wa.me/212522862130?text=Bonjour%20Professeur%20Ouboukhlik%2C%20je%20souhaite%20consulter%20pour%20sciatique." target="_blank" rel="noopener" class="spec-card-link">
+              <i class="fab fa-whatsapp"></i> Prendre RDV pour ce motif <i class="fa fa-arrow-right"></i>
+            </a>
+          </div>
+          <div class="spec-card">
+            <div class="spec-icon"><i class="fa fa-brain" aria-hidden="true"></i></div>
+            <h4>AVC — Accident Vasculaire Cérébral</h4>
+            <p>Consultation neurologique post-AVC, suivi et orientation. Chirurgie en cas d'hématome ou de malformation vasculaire sous-jacente.</p>
+            <a href="https://wa.me/212522862130?text=Bonjour%20Professeur%20Ouboukhlik%2C%20je%20souhaite%20consulter%20apr%C3%A8s%20un%20AVC." target="_blank" rel="noopener" class="spec-card-link">
+              <i class="fab fa-whatsapp"></i> Prendre RDV pour ce motif <i class="fa fa-arrow-right"></i>
+            </a>
+          </div>
+          <div class="spec-card">
+            <div class="spec-icon"><i class="fa fa-hand" aria-hidden="true"></i></div>
+            <h4>Syndrome du canal carpien</h4>
+            <p>Compression du nerf médian au poignet. Chirurgie de libération simple et efficace, pratiquée en ambulatoire.</p>
+            <a href="https://wa.me/212522862130?text=Bonjour%20Professeur%20Ouboukhlik%2C%20je%20souhaite%20consulter%20pour%20syndrome%20du%20canal%20carpien." target="_blank" rel="noopener" class="spec-card-link">
+              <i class="fab fa-whatsapp"></i> Prendre RDV pour ce motif <i class="fa fa-arrow-right"></i>
+            </a>
+          </div>
+          <div class="spec-card">
+            <div class="spec-icon"><i class="fa fa-spine" aria-hidden="true"></i></div>
+            <h4>Neuropathies périphériques</h4>
+            <p>Diagnostic et prise en charge des atteintes des nerfs périphériques, qu'elles soient compressives, métaboliques ou inflammatoires.</p>
+            <a href="https://wa.me/212522862130?text=Bonjour%20Professeur%20Ouboukhlik%2C%20je%20souhaite%20consulter%20pour%20neuropathie%20périphérique." target="_blank" rel="noopener" class="spec-card-link">
+              <i class="fab fa-whatsapp"></i> Prendre RDV pour ce motif <i class="fa fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════ -->
+  <!-- PATHOLOGIES DÉTAILLÉES -->
+  <!-- ═══════════════════════════════════════ -->
+  <section class="section patho-section" id="pathologies" aria-labelledby="patho-heading">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">Informations patients</span>
+        <h2 id="patho-heading">Comprendre votre pathologie</h2>
+        <p>Des informations claires et accessibles pour mieux comprendre votre condition et prendre des décisions éclairées.</p>
+        <div class="divider-gold"></div>
+      </div>
+      <div class="patho-accordions" id="pathoAccordions">
+
+        <!-- 1. HERNIE DISCALE LOMBAIRE -->
+        <div class="patho-item" id="pi-1">
+          <div class="patho-header" onclick="togglePatho('pi-1')" role="button" aria-expanded="false" tabindex="0" aria-controls="pb-1">
+            <div class="patho-header-left">
+              <div class="patho-ico"><i class="fa fa-bone" aria-hidden="true"></i></div>
+              <div>
+                <h4>Hernie discale lombaire</h4>
+                <small>Chirurgie du rachis • Sciatique • Lombalgies</small>
+              </div>
+            </div>
+            <div class="patho-toggle"><i class="fa fa-plus"></i></div>
+          </div>
+          <div class="patho-body" id="pb-1">
+            <div class="patho-grid">
+              <div class="patho-col">
+                <h5>Qu'est-ce que c'est ?</h5>
+                <ul>
+                  <li>Saillie d'un disque intervertébral</li>
+                  <li>Compression du nerf sciatique</li>
+                  <li>Zone lombaire (bas du dos)</li>
+                  <li>Cause fréquente de sciatique</li>
+                </ul>
+              </div>
+              <div class="patho-col">
+                <h5>Symptômes</h5>
+                <ul>
+                  <li>Douleur irradiant dans la jambe</li>
+                  <li>Fourmillements, engourdissements</li>
+                  <li>Faiblesse musculaire</li>
+                  <li>Douleur aggravée en position assise</li>
+                </ul>
+              </div>
+              <div class="patho-col">
+                <h5>Traitement chirurgical</h5>
+                <ul>
+                  <li>Microdiscectomie percutanée</li>
+                  <li>Chirurgie mini-invasive</li>
+                  <li>Retrait du fragment compressif</li>
+                  <li>Récupération rapide en 48-72h</li>
+                </ul>
+              </div>
+            </div>
+            <div class="patho-urgence">
+              <i class="fa fa-exclamation-triangle"></i>
+              <span><strong>Urgence :</strong> Consultez immédiatement en cas de paralysie soudaine, perte de contrôle des sphincters ou douleur fulminante — ce sont des signes de syndrome de la queue de cheval.</span>
+            </div>
+            <a href="https://wa.me/212522862130?text=Bonjour%20Professeur%20Ouboukhlik%2C%20je%20souhaite%20consulter%20pour%20une%20hernie%20discale%20lombaire." target="_blank" rel="noopener" class="btn btn-primary" aria-label="Prendre RDV pour hernie discale lombaire">
+              <i class="fab fa-whatsapp"></i> Parler à l'équipe du Pr Ouboukhlik
+            </a>
+          </div>
+        </div>
+
+        <!-- 2. HERNIE DISCALE CERVICALE -->
+        <div class="patho-item" id="pi-2">
+          <div class="patho-header" onclick="togglePatho('pi-2')" role="button" aria-expanded="false" tabindex="0" aria-controls="pb-2">
+            <div class="patho-header-left">
+              <div class="patho-ico"><i class="fa fa-spa" aria-hidden="true"></i></div>
+              <div>
+                <h4>Hernie discale cervicale</h4>
+                <small>Névralgie cervico-brachiale • Douleurs du cou et du bras</small>
+              </div>
+            </div>
+            <div class="patho-toggle"><i class="fa fa-plus"></i></div>
+          </div>
+          <div class="patho-body" id="pb-2">
+            <div class="patho-grid">
+              <div class="patho-col">
+                <h5>Qu'est-ce que c'est ?</h5>
+                <ul>
+                  <li>Disque herniée dans le cou</li>
+                  <li>Compression d'une racine nerveuse</li>
+                  <li>Parfois, compression de la moelle</li>
+                  <li>Fréquent après 40 ans</li>
+                </ul>
+              </div>
+              <div class="patho-col">
+                <h5>Symptômes</h5>
+                <ul>
+                  <li>Douleur irradiant dans le bras</li>
+                  <li>Engourdissements des doigts</li>
+                  <li>Faiblesse de la main</li>
+                  <li>Douleurs nocturnes intenses</li>
+                </ul>
+              </div>
+              <div class="patho-col">
+                <h5>Traitement chirurgical</h5>
+                <ul>
+                  <li>Discectomie cervicale antérieure</li>
+                  <li>Mise en place d'une cage ou prothèse</li>
+                  <li>Chirurgie mini-invasive</li>
+                  <li>Hospitalisation 1-2 jours</li>
+                </ul>
+              </div>
+            </div>
+            <div class="patho-urgence">
+              <i class="fa fa-exclamation-triangle"></i>
+              <span><strong>Urgence :</strong> Une paralysie des bras ou des jambes, des troubles de la marche ou de la déglutition nécessitent une consultation en urgence.</span>
+            </div>
+            <a href="https://wa.me/212522862130?text=Bonjour%20Professeur%20Ouboukhlik%2C%20je%20souhaite%20consulter%20pour%20une%20hernie%20discale%20cervicale." target="_blank" rel="noopener" class="btn btn-primary" aria-label="Prendre RDV pour hernie discale cervicale">
+              <i class="fab fa-whatsapp"></i> Parler à l'équipe du Pr Ouboukhlik
+            </a>
+          </div>
+        </div>
+
+        <!-- 3. CANAL LOMBAIRE ÉTROIT -->
+        <div class="patho-item" id="pi-3">
+          <div class="patho-header" onclick="togglePatho('pi-3')" role="button" aria-expanded="false" tabindex="0" aria-controls="pb-3">
+            <div class="patho-header-left">
+              <div class="patho-ico"><i class="fa fa-compress-alt" aria-hidden="true"></i></div>
+              <div>
+                <h4>Canal lombaire étroit (sténose)</h4>
+                <small>Difficultés à marcher • Douleurs des jambes</small>
+              </div>
+            </div>
+            <div class="patho-toggle"><i class="fa fa-plus"></i></div>
+          </div>
+          <div class="patho-body" id="pb-3">
+            <div class="patho-grid">
+              <div class="patho-col">
+                <h5>Qu'est-ce que c'est ?</h5>
+                <ul>
+                  <li>Rétrécissement du canal vertébral</li>
+                  <li>Compression des nerfs lombaires</li>
+                  <li>Souvent dégénératif (usure)</li>
+                  <li>Fréquent après 60 ans</li>
+                </ul>
+              </div>
+              <div class="patho-col">
+                <h5>Symptômes</h5>
+                <ul>
+                  <li>Douleurs des jambes à la marche</li>
+                  <li>Soulagement en position assise</li>
+                  <li>Claudication neurogène</li>
+                  <li>Difficulté à tenir debout longtemps</li>
+                </ul>
+              </div>
+              <div class="patho-col">
+                <h5>Traitement chirurgical</h5>
+                <ul>
+                  <li>Laminectomie décompressive</li>
+                  <li>Chirurgie mini-invasive</li>
+                  <li>Élargissement du canal nerveux</li>
+                  <li>Résultats très satisfaisants</li>
+                </ul>
+              </div>
+            </div>
+            <div class="patho-urgence">
+              <i class="fa fa-exclamation-triangle"></i>
+              <span><strong>Signe d'alarme :</strong> Incontinence urinaire ou anale associée aux douleurs — consultez en urgence.</span>
+            </div>
+            <a href="https://wa.me/212522862130?text=Bonjour%20Professeur%20Ouboukhlik%2C%20je%20souhaite%20consulter%20pour%20un%20canal%20lombaire%20%C3%A9troit." target="_blank" rel="noopener" class="btn btn-primary">
+              <i class="fab fa-whatsapp"></i> Parler à l'équipe du Pr Ouboukhlik
+            </a>
+          </div>
+        </div>
+
+        <!-- 4. TUMEUR CÉRÉBRALE -->
+        <div class="patho-item" id="pi-4">
+          <div class="patho-header" onclick="togglePatho('pi-4')" role="button" aria-expanded="false" tabindex="0" aria-controls="pb-4">
+            <div class="patho-header-left">
+              <div class="patho-ico"><i class="fa fa-brain" aria-hidden="true"></i></div>
+              <div>
+                <h4>Tumeur cérébrale</h4>
+                <small>Gliome • Méningiome • Métastase</small>
+              </div>
+            </div>
+            <div class="patho-toggle"><i class="fa fa-plus"></i></div>
+          </div>
+          <div class="patho-body" id="pb-4">
+            <div class="patho-grid">
+              <div class="patho-col">
+                <h5>Qu'est-ce que c'est ?</h5>
+                <ul>
+                  <li>Croissance anormale de cellules dans le cerveau</li>
+                  <li>Peut être bénigne (méningiome) ou maligne</li>
+                  <li>Primaire ou secondaire (métastase)</li>
+                  <li>Diagnostic par IRM</li>
+                </ul>
+              </div>
+              <div class="patho-col">
+                <h5>Symptômes à surveiller</h5>
+                <ul>
+                  <li>Maux de tête inhabituels et persistants</li>
+                  <li>Crises d'épilepsie récentes</li>
+                  <li>Troubles de la mémoire ou du comportement</li>
+                  <li>Faiblesse ou troubles de la vision</li>
+                </ul>
+              </div>
+              <div class="patho-col">
+                <h5>L'approche chirurgicale</h5>
+                <ul>
+                  <li>Craniotomie avec navigation cérébrale</li>
+                  <li>Chirurgie éveillée si zone éloquente</li>
+                  <li>Exérèse maximale et sécurisée</li>
+                  <li>Coordination avec oncologie</li>
+                </ul>
+              </div>
+            </div>
+            <div class="patho-urgence">
+              <i class="fa fa-exclamation-triangle"></i>
+              <span><strong>Urgence :</strong> Déficit neurologique brutal, crise d'épilepsie inaugurale, vomissements en jet avec maux de tête intenses — appelez le 15 ou rendez-vous aux urgences.</span>
+            </div>
+            <a href="https://wa.me/212522862130?text=Bonjour%20Professeur%20Ouboukhlik%2C%20je%20souhaite%20consulter%20pour%20une%20tumeur%20c%C3%A9r%C3%A9brale." target="_blank" rel="noopener" class="btn btn-primary">
+              <i class="fab fa-whatsapp"></i> Parler à l'équipe du Pr Ouboukhlik
+            </a>
+          </div>
+        </div>
+
+        <!-- 5. HYDROCÉPHALIE -->
+        <div class="patho-item" id="pi-5">
+          <div class="patho-header" onclick="togglePatho('pi-5')" role="button" aria-expanded="false" tabindex="0" aria-controls="pb-5">
+            <div class="patho-header-left">
+              <div class="patho-ico"><i class="fa fa-tint" aria-hidden="true"></i></div>
+              <div>
+                <h4>Hydrocéphalie</h4>
+                <small>Adulte & enfant • Dérivation ventriculaire</small>
+              </div>
+            </div>
+            <div class="patho-toggle"><i class="fa fa-plus"></i></div>
+          </div>
+          <div class="patho-body" id="pb-5">
+            <div class="patho-grid">
+              <div class="patho-col">
+                <h5>Qu'est-ce que c'est ?</h5>
+                <ul>
+                  <li>Accumulation excessive de LCR dans le crâne</li>
+                  <li>Augmentation de la pression intracrânienne</li>
+                  <li>Congénitale ou acquise (tumeur, méningite)</li>
+                  <li>Touche l'enfant et l'adulte</li>
+                </ul>
+              </div>
+              <div class="patho-col">
+                <h5>Symptômes</h5>
+                <ul>
+                  <li>Chez l'enfant : grosse tête, fontanelle tendue</li>
+                  <li>Chez l'adulte : céphalées matinales</li>
+                  <li>Troubles de la marche et de la mémoire</li>
+                  <li>Incontinence urinaire (hydrocéphalie à pression normale)</li>
+                </ul>
+              </div>
+              <div class="patho-col">
+                <h5>Traitement chirurgical</h5>
+                <ul>
+                  <li>Dérivation ventriculo-péritonéale (valve)</li>
+                  <li>Ventriculocisternostomie endoscopique</li>
+                  <li>Suivi à vie avec contrôles réguliers</li>
+                  <li>Résultats excellents si traitement précoce</li>
+                </ul>
+              </div>
+            </div>
+            <div class="patho-urgence">
+              <i class="fa fa-exclamation-triangle"></i>
+              <span><strong>Urgence :</strong> Chez l'enfant : macrocrânie d'évolution rapide, regard en coucher de soleil. Chez l'adulte : céphalées très intenses, vomissements, troubles de conscience — appelez le 15.</span>
+            </div>
+            <a href="https://wa.me/212522862130?text=Bonjour%20Professeur%20Ouboukhlik%2C%20je%20souhaite%20consulter%20pour%20hydrocéphalie." target="_blank" rel="noopener" class="btn btn-primary">
+              <i class="fab fa-whatsapp"></i> Parler à l'équipe du Pr Ouboukhlik
+            </a>
+          </div>
+        </div>
+
+      </div><!-- /accordions -->
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════ -->
+  <!-- PROCESSUS DE CONSULTATION -->
+  <!-- ═══════════════════════════════════════ -->
+  <section class="section process-section" id="processus">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">Comment ça marche</span>
+        <h2>Votre consultation en 4 étapes simples</h2>
+        <p>Un parcours clair et rassurant, de la prise de contact jusqu'à votre suivi post-opératoire.</p>
+        <div class="divider-gold"></div>
+      </div>
+      <div class="process-steps">
+        <div class="process-step">
+          <div class="process-num">1</div>
+          <h4>Prenez contact</h4>
+          <p>Contactez-nous via WhatsApp, par téléphone, ou via le formulaire de rendez-vous en ligne. Réponse rapide garantie.</p>
+        </div>
+        <div class="process-step">
+          <div class="process-num">2</div>
+          <h4>Consultation initiale</h4>
+          <p>Le Pr Ouboukhlik prend le temps d'écouter votre plainte, d'examiner vos bilans et d'établir un diagnostic précis.</p>
+        </div>
+        <div class="process-step">
+          <div class="process-num">3</div>
+          <h4>Plan de traitement</h4>
+          <p>Un plan thérapeutique personnalisé vous est proposé, médical ou chirurgical, expliqué clairement en français et en arabe.</p>
+        </div>
+        <div class="process-step">
+          <div class="process-num">4</div>
+          <h4>Suivi & accompagnement</h4>
+          <p>Un suivi rigoureux est assuré après l'intervention, pour garantir une récupération optimale et répondre à vos questions.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════ -->
+  <!-- PARCOURS & EXPERTISE -->
+  <!-- ═══════════════════════════════════════ -->
+  <section class="section parcours-section" id="parcours" aria-labelledby="parcours-heading">
+    <div class="container">
+      <div class="parcours-inner">
+        <!-- Photo & Stats -->
+        <div class="parcours-photo" aria-hidden="true">
+          <div class="parcours-photo-placeholder">
+            <i class="fa fa-user-md"></i>
+          </div>
+          <h3 style="color:var(--navy);margin-bottom:4px">Pr Ali Ouboukhlik</h3>
+          <p style="font-size:0.9rem;color:var(--gold);font-weight:600;margin-bottom:16px">Neurochirurgien — Neurologue</p>
+          <p style="font-size:0.85rem;color:var(--text-light);line-height:1.7">
+            Un praticien reconnu pour son excellence clinique, sa pédagogie et son engagement envers chaque patient. Disponible en français et en arabe.
+          </p>
+          <div class="parcours-stats">
+            <div class="parcours-stat">
+              <div class="parcours-stat-num">30<span>+</span></div>
+              <div class="parcours-stat-label">Années d'expérience</div>
+            </div>
+            <div class="parcours-stat">
+              <div class="parcours-stat-num">2</div>
+              <div class="parcours-stat-label">CHU de référence</div>
+            </div>
+            <div class="parcours-stat">
+              <div class="parcours-stat-num">2</div>
+              <div class="parcours-stat-label">Langues de consultation</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Timeline -->
+        <div>
+          <span class="section-badge">Parcours professionnel</span>
+          <h2 id="parcours-heading" style="margin-bottom:12px">Une formation d'excellence,<br><em style="color:var(--gold)">une expertise au service de Casablanca</em></h2>
+          <p style="margin-bottom:40px">Formé en France, aguerri au contact des meilleurs neurochirurgiens internationaux, le Professeur Ouboukhlik a mis toute cette expertise au service des patients marocains.</p>
+
+          <div class="timeline" role="list">
+            <div class="timeline-item" role="listitem">
+              <div class="timeline-dot"></div>
+              <div class="timeline-year">Formation initiale</div>
+              <h4>Faculté de Médecine de Marseille</h4>
+              <p>Obtention du titre de Docteur en Médecine et spécialisation en Neurochirurgie dans l'une des facultés les plus réputées de France.</p>
+            </div>
+            <div class="timeline-item" role="listitem">
+              <div class="timeline-dot"></div>
+              <div class="timeline-year">Expérience française</div>
+              <h4>CHU La Timone — Marseille</h4>
+              <p>Praticien au sein de l'un des plus importants centres de neurochirurgie d'Europe, permettant une exposition aux cas les plus complexes.</p>
+            </div>
+            <div class="timeline-item" role="listitem">
+              <div class="timeline-dot"></div>
+              <div class="timeline-year">Retour au Maroc</div>
+              <h4>CHU Ibn Rochd & Faculté de Médecine de Casablanca</h4>
+              <p>Praticien et enseignant au CHU de référence du Maroc, formant la prochaine génération de neurochirurgiens marocains. Secrétaire Général de la Société Marocaine de Neurochirurgie.</p>
+            </div>
+            <div class="timeline-item" role="listitem">
+              <div class="timeline-dot"></div>
+              <div class="timeline-year">Aujourd'hui</div>
+              <h4>Cabinet privé & Clinique Al Farabi — Casablanca</h4>
+              <p>Professeur titulaire exerçant en cabinet privé dans le Quartier des Hôpitaux, offrant consultations et chirurgies à la clinique Al Farabi avec une accessibilité et un suivi personnalisé.</p>
+            </div>
+          </div>
+
+          <a href="#rdv" class="btn btn-navy" style="margin-top:8px" aria-label="Prendre rendez-vous avec le Pr Ouboukhlik">
+            <i class="fa fa-calendar-check"></i>
+            Prendre Rendez-vous avec le Professeur
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════ -->
+  <!-- AVIS PATIENTS -->
+  <!-- ═══════════════════════════════════════ -->
+  <section class="section avis-section" id="avis" aria-labelledby="avis-heading">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">Témoignages</span>
+        <h2 id="avis-heading">Ce que disent nos patients</h2>
+        <p>Des témoignages qui reflètent notre engagement pour une prise en charge humaine et experte.</p>
+        <div class="divider-gold"></div>
+      </div>
+      <div class="avis-grid">
+        <div class="avis-card">
+          <div class="avis-stars" aria-label="5 étoiles sur 5">★★★★★</div>
+          <p class="avis-text">"Après deux ans de douleurs insupportables dans la jambe, le Professeur Ouboukhlik a diagnostiqué ma hernie discale et m'a opéré avec maestria. Je marche sans douleur depuis. Sa façon d'expliquer l'intervention m'a rassuré dès le premier rendez-vous."</p>
+          <div class="avis-author">
+            <div class="avis-avatar a1" aria-hidden="true">K</div>
+            <div>
+              <div class="avis-name">Karim B.</div>
+              <div class="avis-patho">Hernie discale lombaire · Casablanca</div>
+            </div>
+          </div>
+        </div>
+        <div class="avis-card">
+          <div class="avis-stars" aria-label="5 étoiles sur 5">★★★★★</div>
+          <p class="avis-text">"Mon fils de 4 ans souffrait d'hydrocéphalie. Le Professeur nous a expliqué chaque étape avec patience et bienveillance. L'opération s'est très bien passée. Nous lui sommes infiniment reconnaissants pour son professionnalisme et son humanité."</p>
+          <div class="avis-author">
+            <div class="avis-avatar a2" aria-hidden="true">S</div>
+            <div>
+              <div class="avis-name">Samira E.</div>
+              <div class="avis-patho">Hydrocéphalie pédiatrique · Rabat</div>
+            </div>
+          </div>
+        </div>
+        <div class="avis-card">
+          <div class="avis-stars" aria-label="5 étoiles sur 5">★★★★★</div>
+          <p class="avis-text">"J'étais terrifiée par le diagnostic de méningiome. Le Pr Ouboukhlik m'a mise en confiance dès la consultation. Grâce à lui, j'ai été opérée dans les meilleures conditions. Six mois après, tout va bien et je reprends une vie normale."</p>
+          <div class="avis-author">
+            <div class="avis-avatar a3" aria-hidden="true">F</div>
+            <div>
+              <div class="avis-name">Fatima Z.</div>
+              <div class="avis-patho">Méningiome cérébral · Casablanca</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <p class="avis-disclaimer">* Ces témoignages sont présentés à titre illustratif. Les résultats peuvent varier selon les cas.</p>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════ -->
+  <!-- FORMULAIRE RDV -->
+  <!-- ═══════════════════════════════════════ -->
+  <section class="section rdv-section" id="rdv" aria-labelledby="rdv-heading">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">Prise de rendez-vous</span>
+        <h2 id="rdv-heading">Consultez le Professeur Ouboukhlik</h2>
+        <p>Remplissez le formulaire et envoyez-nous votre demande directement sur WhatsApp. Réponse dans les meilleurs délais.</p>
+        <div class="divider-gold"></div>
+      </div>
+      <div class="rdv-inner">
+        <!-- Formulaire -->
+        <div class="rdv-form-wrap">
+          <h3>Demande de rendez-vous</h3>
+          <p>Tous vos renseignements restent strictement confidentiels.</p>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="rdv-prenom">Prénom *</label>
+              <input type="text" id="rdv-prenom" name="prenom" placeholder="Votre prénom" required autocomplete="given-name" />
+            </div>
+            <div class="form-group">
+              <label for="rdv-nom">Nom *</label>
+              <input type="text" id="rdv-nom" name="nom" placeholder="Votre nom" required autocomplete="family-name" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="rdv-tel">Téléphone *</label>
+            <input type="tel" id="rdv-tel" name="tel" placeholder="06 XX XX XX XX" required autocomplete="tel" />
+          </div>
+          <div class="form-group">
+            <label for="rdv-motif">Motif de consultation *</label>
+            <select id="rdv-motif" name="motif" required>
+              <option value="">— Sélectionnez votre motif —</option>
+              <optgroup label="Neurochirurgie crânienne">
+                <option value="Tumeur cérébrale">Tumeur cérébrale</option>
+                <option value="Anévrisme cérébral">Anévrisme cérébral</option>
+                <option value="Malformation vasculaire (MAV)">Malformation vasculaire (MAV)</option>
+                <option value="Hydrocéphalie">Hydrocéphalie</option>
+                <option value="Chirurgie stéréotaxique">Chirurgie stéréotaxique</option>
+                <option value="Traumatisme crânien">Traumatisme crânien</option>
+              </optgroup>
+              <optgroup label="Neurochirurgie rachidienne">
+                <option value="Hernie discale lombaire">Hernie discale lombaire</option>
+                <option value="Hernie discale cervicale">Hernie discale cervicale</option>
+                <option value="Hernie discale dorsale">Hernie discale dorsale</option>
+                <option value="Canal lombaire étroit">Canal lombaire étroit</option>
+                <option value="Fracture vertébrale">Fracture vertébrale</option>
+                <option value="Spondylodèse / Stabilisation vertébrale">Spondylodèse / Stabilisation vertébrale</option>
+              </optgroup>
+              <optgroup label="Neurochirurgie pédiatrique">
+                <option value="Hydrocéphalie de l'enfant">Hydrocéphalie de l'enfant</option>
+                <option value="Tumeur cérébrale pédiatrique">Tumeur cérébrale pédiatrique</option>
+                <option value="Malformation congénitale">Malformation congénitale</option>
+              </optgroup>
+              <optgroup label="Neurologie / Consultation">
+                <option value="Névralgie cervico-brachiale">Névralgie cervico-brachiale</option>
+                <option value="Sciatique / Cruralgie">Sciatique / Cruralgie</option>
+                <option value="AVC — Accident Vasculaire Cérébral">AVC — Accident Vasculaire Cérébral</option>
+                <option value="Syndrome du canal carpien">Syndrome du canal carpien</option>
+                <option value="Tumeur de la moelle épinière">Tumeur de la moelle épinière</option>
+                <option value="Neuropathie périphérique">Neuropathie périphérique</option>
+                <option value="Autre / Avis médical général">Autre / Avis médical général</option>
+              </optgroup>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="rdv-message">Message complémentaire (optionnel)</label>
+            <textarea id="rdv-message" name="message" placeholder="Décrivez brièvement vos symptômes, vos examens réalisés, ou vos questions..."></textarea>
+          </div>
+          <div class="rdv-form-btns">
+            <button type="button" class="btn btn-primary" onclick="sendWhatsApp()" aria-label="Envoyer votre demande de rendez-vous sur WhatsApp">
+              <i class="fab fa-whatsapp" style="font-size:1.2rem"></i>
+              Envoyer via WhatsApp
+            </button>
+            <a href="tel:+212522862130" class="btn btn-outline" aria-label="Appeler le cabinet directement">
+              <i class="fa fa-phone"></i>
+              Appeler directement : 05 22 86 21 30
+            </a>
+          </div>
+          <p style="font-size:0.78rem;color:var(--grey);margin-top:12px;text-align:center">
+            <i class="fa fa-lock"></i> Vos données sont confidentielles et ne seront jamais partagées.
+          </p>
+        </div>
+
+        <!-- Info -->
+        <div class="rdv-info">
+          <h3 class="rdv-info-title">Informations pratiques</h3>
+
+          <div class="rdv-info-card">
+            <h5>📍 Cabinet principal</h5>
+            <div class="rdv-info-item">
+              <i class="fa fa-map-marker-alt"></i>
+              <span>15 Rue de la Lande, Angle Rue Amyot, Appt. 15, 2ème étage<br>Quartier des Hôpitaux, <strong>en face de l'Hôpital 20 Août</strong><br>Casablanca 20360</span>
+            </div>
+            <div class="rdv-info-item">
+              <i class="fa fa-phone"></i>
+              <span><a href="tel:+212522862130">05 22 86 21 30</a></span>
+            </div>
+            <div class="rdv-info-item">
+              <i class="fab fa-whatsapp"></i>
+              <span><a href="https://wa.me/212522862130" target="_blank" rel="noopener">WhatsApp professionnel : 05 22 86 21 30</a></span>
+            </div>
+          </div>
+
+          <div class="rdv-info-card">
+            <h5>🏥 Clinique partenaire</h5>
+            <div class="rdv-info-item">
+              <i class="fa fa-hospital"></i>
+              <span><strong>Clinique Al Farabi</strong><br>7 Rue Jean Jaurès, Casablanca</span>
+            </div>
+          </div>
+
+          <div class="rdv-info-card">
+            <h5>🕐 Horaires de consultation</h5>
+            <div class="rdv-info-item">
+              <i class="fa fa-calendar"></i>
+              <span>Lundi — Vendredi<br>Sur rendez-vous. Contacter le secrétariat pour disponibilités.</span>
+            </div>
+          </div>
+
+          <div class="rdv-info-card">
+            <h5>💳 Assurances & mutuelles acceptées</h5>
+            <div class="assurance-pills">
+              <span class="assurance-pill">CNOPS</span>
+              <span class="assurance-pill">CNSS</span>
+              <span class="assurance-pill">Assurances privées</span>
+              <span class="assurance-pill">Mutuelles</span>
+              <span class="assurance-pill">Honoraires libres</span>
+            </div>
+            <p style="font-size:0.8rem;margin-top:10px;color:var(--grey)">Renseignez-vous sur les tarifs lors de la prise de rendez-vous.</p>
+          </div>
+
+          <div class="urgence-card">
+            <div class="urgence-icon"><i class="fa fa-ambulance"></i></div>
+            <div>
+              <h5>Urgence neurologique</h5>
+              <p>En cas d'urgence : appelez le <strong style="color:#E53E3E">15 (SAMU)</strong> ou rendez-vous aux urgences du CHU Ibn Rochd de Casablanca.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════ -->
+  <!-- CTA BANNER -->
+  <!-- ═══════════════════════════════════════ -->
+  <div class="cta-banner" aria-label="Appel à l'action">
+    <div class="container">
+      <div class="cta-banner-inner">
+        <h2>Besoin d'une consultation neurochirurgicale ?</h2>
+        <p>Le Professeur Ouboukhlik vous reçoit à son cabinet de Casablanca. Prenez rendez-vous dès aujourd'hui.</p>
+        <div class="cta-banner-btns">
+          <a
+            href="https://wa.me/212522862130?text=Bonjour%20Professeur%20Ouboukhlik%2C%20je%20souhaite%20prendre%20rendez-vous."
+            target="_blank" rel="noopener"
+            class="btn btn-primary"
+            aria-label="Prendre rendez-vous sur WhatsApp"
+          >
+            <i class="fab fa-whatsapp" style="font-size:1.2rem"></i>
+            Prendre Rendez-vous sur WhatsApp
+          </a>
+          <a href="tel:+212522862130" class="btn btn-secondary" aria-label="Appeler le cabinet">
+            <i class="fa fa-phone"></i>
+            05 22 86 21 30
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════ -->
+  <!-- CONTACT & MAP -->
+  <!-- ═══════════════════════════════════════ -->
+  <section class="section contact-section" id="contact" aria-labelledby="contact-heading">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">Nous trouver</span>
+        <h2 id="contact-heading">Contact & Accès au Cabinet</h2>
+        <p>Situé dans le Quartier des Hôpitaux, en face de l'Hôpital 20 Août — au cœur du pôle médical de Casablanca.</p>
+        <div class="divider-gold"></div>
+      </div>
+      <div class="contact-inner">
+        <!-- Info -->
+        <div>
+          <div class="contact-info-item">
+            <div class="contact-info-icon"><i class="fa fa-map-marker-alt" aria-hidden="true"></i></div>
+            <div class="contact-info-text">
+              <h5>Adresse du cabinet</h5>
+              <p>15 Rue de la Lande, Angle Rue Amyot<br>Appartement 15, 2ème étage<br>Quartier des Hôpitaux<br><strong>En face de l'Hôpital 20 Août</strong><br>Casablanca 20360</p>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="contact-info-icon"><i class="fa fa-phone" aria-hidden="true"></i></div>
+            <div class="contact-info-text">
+              <h5>Téléphone</h5>
+              <a href="tel:+212522862130">05 22 86 21 30</a>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="contact-info-icon" style="background:linear-gradient(135deg,var(--whatsapp),var(--whatsapp-dark))"><i class="fab fa-whatsapp" aria-hidden="true"></i></div>
+            <div class="contact-info-text">
+              <h5>WhatsApp professionnel</h5>
+              <a href="https://wa.me/212522862130" target="_blank" rel="noopener">05 22 86 21 30</a>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="contact-info-icon"><i class="fa fa-hospital" aria-hidden="true"></i></div>
+            <div class="contact-info-text">
+              <h5>Clinique Al Farabi</h5>
+              <p>7 Rue Jean Jaurès, Casablanca<br>Interventions chirurgicales</p>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="contact-info-icon"><i class="fa fa-language" aria-hidden="true"></i></div>
+            <div class="contact-info-text">
+              <h5>Langues de consultation</h5>
+              <p>Français 🇫🇷 · Arabe 🇲🇦</p>
+            </div>
+          </div>
+          <a href="#rdv" class="btn btn-navy" aria-label="Prendre un rendez-vous">
+            <i class="fa fa-calendar-check"></i>
+            Prendre Rendez-vous
+          </a>
+        </div>
+        <!-- Map -->
+        <div>
+          <div class="map-wrap">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3324.4!2d-7.6114!3d33.5832!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2z15+Rue+de+la+Lande%2C+Casablanca!5e0!3m2!1sfr!2sma!4v1620000000000"
+              loading="lazy"
+              allowfullscreen
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Localisation du cabinet du Pr Ouboukhlik — Quartier des Hôpitaux, Casablanca"
+              aria-label="Carte Google Maps du cabinet"
+            ></iframe>
+          </div>
+          <div style="margin-top:16px;background:white;border-radius:var(--radius-md);padding:16px 20px;border:1px solid var(--grey-light)">
+            <p style="font-size:0.88rem;color:var(--text-light);display:flex;gap:8px;align-items:flex-start">
+              <i class="fa fa-info-circle" style="color:var(--blue);margin-top:2px;flex-shrink:0"></i>
+              <span><strong style="color:var(--navy)">Repère :</strong> Le cabinet se trouve au 2ème étage du 15 Rue de la Lande, directement en face de l'Hôpital du 20 Août 1953, dans le Quartier des Hôpitaux — l'un des pôles médicaux les plus accessibles de Casablanca.</span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════ -->
+  <!-- FOOTER -->
+  <!-- ═══════════════════════════════════════ -->
+  <footer role="contentinfo">
+    <div class="footer-main">
+      <div class="container">
+        <div class="footer-grid">
+          <!-- Brand -->
+          <div>
+            <div class="footer-brand-name">Pr Ali Ouboukhlik</div>
+            <div class="footer-brand-sub">Neurochirurgien · Neurologue · Casablanca</div>
+            <p class="footer-desc">
+              Professeur titulaire en neurochirurgie adulte et pédiatrique. Plus de 30 ans d'expérience au service de la santé neurologique au Maroc et à l'international.
+            </p>
+            <div class="footer-social" aria-label="Réseaux sociaux">
+              <a href="tel:+212522862130" class="footer-social-link" aria-label="Téléphone"><i class="fa fa-phone"></i></a>
+              <a href="https://wa.me/212522862130" target="_blank" rel="noopener" class="footer-social-link" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+              <a href="#contact" class="footer-social-link" aria-label="Localisation"><i class="fa fa-map-marker-alt"></i></a>
+            </div>
+          </div>
+          <!-- Spécialités -->
+          <div>
+            <div class="footer-col-title">Spécialités</div>
+            <nav class="footer-links" aria-label="Liens spécialités">
+              <a href="#specialites">Chirurgie des tumeurs cérébrales</a>
+              <a href="#specialites">Hernies discales</a>
+              <a href="#specialites">Canal lombaire étroit</a>
+              <a href="#specialites">Hydrocéphalie</a>
+              <a href="#specialites">Anévrismes cérébraux</a>
+              <a href="#specialites">Neurochirurgie pédiatrique</a>
+            </nav>
+          </div>
+          <!-- Navigation -->
+          <div>
+            <div class="footer-col-title">Navigation</div>
+            <nav class="footer-links" aria-label="Navigation principale">
+              <a href="#accueil">Accueil</a>
+              <a href="#specialites">Spécialités</a>
+              <a href="#pathologies">Pathologies</a>
+              <a href="#parcours">Parcours & Expertise</a>
+              <a href="#rdv">Prendre Rendez-vous</a>
+              <a href="#contact">Contact & Accès</a>
+            </nav>
+          </div>
+          <!-- Contact -->
+          <div>
+            <div class="footer-col-title">Nous Contacter</div>
+            <div class="footer-contact-item">
+              <i class="fa fa-map-marker-alt"></i>
+              <span>15 Rue de la Lande, Appt. 15, 2ème ét.<br>Quartier des Hôpitaux, Casablanca 20360</span>
+            </div>
+            <div class="footer-contact-item">
+              <i class="fa fa-phone"></i>
+              <a href="tel:+212522862130">05 22 86 21 30</a>
+            </div>
+            <div class="footer-contact-item">
+              <i class="fab fa-whatsapp"></i>
+              <a href="https://wa.me/212522862130" target="_blank" rel="noopener">WhatsApp : 05 22 86 21 30</a>
+            </div>
+            <div class="footer-contact-item">
+              <i class="fa fa-hospital"></i>
+              <span>Clinique Al Farabi, 7 Rue Jean Jaurès</span>
+            </div>
+            <div style="margin-top:16px">
+              <a href="https://wa.me/212522862130?text=Bonjour%20Professeur%20Ouboukhlik%2C%20je%20souhaite%20prendre%20rendez-vous." target="_blank" rel="noopener" class="btn btn-primary" style="font-size:0.85rem;padding:11px 20px" aria-label="Prendre rendez-vous sur WhatsApp">
+                <i class="fab fa-whatsapp"></i> RDV sur WhatsApp
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <hr class="footer-divider" />
+    <div class="container">
+      <div class="footer-bottom">
+        <p>© 2024 Pr Ali Ouboukhlik — Neurochirurgien Casablanca. Tous droits réservés.</p>
+        <p>Site réalisé à des fins d'information médicale.</p>
+      </div>
+    </div>
+    <div class="footer-disclaimer" role="note" aria-label="Mentions légales">
+      <div class="container">
+        <p>
+          <strong>Avertissement médical :</strong> Ce site est à titre informatif uniquement et ne remplace pas une consultation médicale professionnelle.
+          <strong>En cas d'urgence neurologique, appelez le <a href="tel:15" style="color:#fc8181;font-weight:700">15 (SAMU)</a></strong> ou rendez-vous aux urgences les plus proches.
+          Les informations présentées ne constituent pas un diagnostic médical.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ═══════════════════════════════════════ -->
+  <!-- FLOATING WHATSAPP BUTTON -->
+  <!-- ═══════════════════════════════════════ -->
+  <div class="wa-float" role="complementary" aria-label="Bouton WhatsApp flottant">
+    <div class="wa-tooltip">Prendre RDV sur WhatsApp</div>
+    <a
+      href="https://wa.me/212522862130?text=Bonjour%20Professeur%20Ouboukhlik%2C%20je%20souhaite%20prendre%20rendez-vous."
+      target="_blank" rel="noopener"
+      class="wa-btn"
+      aria-label="Prendre rendez-vous sur WhatsApp avec le Pr Ouboukhlik"
+    >
+      <i class="fab fa-whatsapp" aria-hidden="true"></i>
+    </a>
+  </div>
+
+  <!-- Scroll to top -->
+  <button id="scrollTop" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Retour en haut de page">
+    <i class="fa fa-arrow-up" aria-hidden="true"></i>
+  </button>
+
+  <!-- ═══════════════════════════════════════ -->
+  <!-- JAVASCRIPT -->
+  <!-- ═══════════════════════════════════════ -->
+  <script>
+    /* ── Navigation scroll effect ── */
+    const nav = document.getElementById('mainNav');
+    const scrollTopBtn = document.getElementById('scrollTop');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 60) {
+        nav.classList.add('scrolled');
+        scrollTopBtn.classList.add('visible');
+      } else {
+        nav.classList.remove('scrolled');
+        scrollTopBtn.classList.remove('visible');
+      }
+      // Active nav link
+      const sections = document.querySelectorAll('section[id]');
+      const navLinks = document.querySelectorAll('.nav-links a');
+      let current = '';
+      sections.forEach(s => {
+        if (window.scrollY >= s.offsetTop - 100) current = s.id;
+      });
+      navLinks.forEach(link => {
+        link.classList.remove('active');
+        if (link.getAttribute('href') === '#' + current) link.classList.add('active');
+      });
+    });
+
+    /* ── Mobile menu ── */
+    const toggle = document.getElementById('navToggle');
+    const mobileMenu = document.getElementById('mobileMenu');
+    toggle.addEventListener('click', () => {
+      const isOpen = mobileMenu.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', isOpen);
+      toggle.innerHTML = isOpen ? '<i class="fa fa-times"></i>' : '<i class="fa fa-bars"></i>';
+      document.body.style.overflow = isOpen ? 'hidden' : '';
+    });
+    function closeMobileMenu() {
+      mobileMenu.classList.remove('open');
+      toggle.setAttribute('aria-expanded', 'false');
+      toggle.innerHTML = '<i class="fa fa-bars"></i>';
+      document.body.style.overflow = '';
+    }
+
+    /* ── Specialites tabs ── */
+    function switchTab(btn, category) {
+      // Update tabs
+      document.querySelectorAll('.spec-tab').forEach(t => {
+        t.classList.remove('active');
+        t.setAttribute('aria-selected', 'false');
+      });
+      btn.classList.add('active');
+      btn.setAttribute('aria-selected', 'true');
+      // Update categories
+      document.querySelectorAll('.spec-category').forEach(c => c.classList.remove('active'));
+      document.getElementById('cat-' + category).classList.add('active');
+    }
+
+    /* ── Pathologies accordion ── */
+    function togglePatho(id) {
+      const item = document.getElementById(id);
+      const isOpen = item.classList.contains('open');
+      // Close all
+      document.querySelectorAll('.patho-item').forEach(i => {
+        i.classList.remove('open');
+        const h = i.querySelector('.patho-header');
+        if (h) h.setAttribute('aria-expanded', 'false');
+      });
+      // Open if was closed
+      if (!isOpen) {
+        item.classList.add('open');
+        const h = item.querySelector('.patho-header');
+        if (h) h.setAttribute('aria-expanded', 'true');
+      }
+    }
+    // Keyboard support for accordion
+    document.querySelectorAll('.patho-header').forEach(header => {
+      header.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          header.click();
+        }
+      });
+    });
+
+    /* ── WhatsApp RDV form ── */
+    function sendWhatsApp() {
+      const prenom = document.getElementById('rdv-prenom').value.trim();
+      const nom = document.getElementById('rdv-nom').value.trim();
+      const tel = document.getElementById('rdv-tel').value.trim();
+      const motif = document.getElementById('rdv-motif').value;
+      const message = document.getElementById('rdv-message').value.trim();
+
+      if (!prenom || !nom || !tel || !motif) {
+        alert('Merci de remplir tous les champs obligatoires (prénom, nom, téléphone, motif).');
+        return;
+      }
+
+      let waMsg = `Bonjour Professeur Ouboukhlik,\n\nJe souhaite prendre rendez-vous pour une consultation.\n\n`;
+      waMsg += `👤 *Nom :* ${prenom} ${nom}\n`;
+      waMsg += `📞 *Téléphone :* ${tel}\n`;
+      waMsg += `🩺 *Motif :* ${motif}\n`;
+      if (message) {
+        waMsg += `\n💬 *Message :* ${message}\n`;
+      }
+      waMsg += `\nMerci de confirmer la disponibilité. Cordialement.`;
+
+      const encoded = encodeURIComponent(waMsg);
+      window.open(`https://wa.me/212522862130?text=${encoded}`, '_blank', 'noopener,noreferrer');
+    }
+
+    /* ── Smooth scroll for anchor links ── */
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          e.preventDefault();
+          const offset = 80;
+          window.scrollTo({ top: target.offsetTop - offset, behavior: 'smooth' });
+          closeMobileMenu();
+        }
+      });
+    });
+
+    /* ── Intersection observer for subtle entrance animation ── */
+    const animEls = document.querySelectorAll('.why-card, .spec-card, .avis-card, .process-step, .timeline-item');
+    if ('IntersectionObserver' in window) {
+      const io = new IntersectionObserver((entries) => {
+        entries.forEach(e => {
+          if (e.isIntersecting) {
+            e.target.style.opacity = '1';
+            e.target.style.transform = 'translateY(0)';
+            io.unobserve(e.target);
+          }
+        });
+      }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+
+      animEls.forEach((el, i) => {
+        el.style.opacity = '0';
+        el.style.transform = 'translateY(20px)';
+        el.style.transition = `opacity 0.5s ease ${i * 0.05}s, transform 0.5s ease ${i * 0.05}s`;
+        io.observe(el);
+      });
+    }
+  </script>
+</body>
+</html>
